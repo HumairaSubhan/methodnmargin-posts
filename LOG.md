@@ -22,6 +22,10 @@
 | 2026-11-29 14:00 | Paycheck | "Plan it before payday spends it." · cream, before/after text cards left + tilted plan phone right | posts/2026-11-29-paycheck-plan-spending.jpg | scheduled #444747909 |
 | 2026-11-29 17:00 | Budget | "Leftovers don't disappear." · light lime, wide envelopes card strip + tilted move-money sheet + dark tag (rollover) | posts/2026-11-29-budget-envelopes.jpg | scheduled #444747925 |
 | 2026-11-29 19:00 | Paycheck | "End of the month? Take five." · navy stat poster: giant gold "5" + 3-item checklist left, tilted review card + white quote card right | posts/2026-11-29-paycheck-monthly-review.jpg | scheduled #444747939 |
+| 2026-11-30 12:00 | Budget | "Big yearly bills? Save a bit monthly." · dark green, left-aligned hook + two stacked offset sinking-fund cards + clay round "no more surprise bills" sticker | posts/2026-11-30-budget-sinking-funds.jpg | scheduled #445718677 |
+| 2026-11-30 14:00 | Paycheck | "Know where you really stand." · cream equation poster (own − owe = net worth) white card + 2 navy fact boxes (net worth) | posts/2026-11-30-paycheck-net-worth.jpg | scheduled #445718695 |
+| 2026-11-30 17:00 | Budget | "Spent it? Log it. Then move on." · cream, annotated close-up of "I spent…" sheet right + 3 numbered dark callouts left (quick log) | posts/2026-11-30-budget-quick-log.jpg | scheduled #445718703 |
+| 2026-11-30 19:00 | Paycheck | "Is this paycheck on track?" · navy, centered phone (insights) + 3 white text chips + gold "plus" chip around it | posts/2026-11-30-paycheck-insights.jpg | scheduled #445718721 |
 
 ## Pinterest pins (board "ADHD Budgeting.", link to shop)
 | Date / time (Riyadh) | Image | Metricool |
@@ -47,3 +51,7 @@
 | 2026-11-29 14:30 | posts/2026-11-29-paycheck-plan-spending.jpg | pin #444748302 |
 | 2026-11-29 17:30 | posts/2026-11-29-budget-envelopes.jpg | pin #444748310 |
 | 2026-11-29 19:30 | posts/2026-11-29-paycheck-monthly-review.jpg | pin #444748324 |
+| 2026-11-30 12:30 | posts/2026-11-30-budget-sinking-funds.jpg | pin #445718947 |
+| 2026-11-30 14:30 | posts/2026-11-30-paycheck-net-worth.jpg | pin #445718957 |
+| 2026-11-30 17:30 | posts/2026-11-30-budget-quick-log.jpg | pin #445718969 |
+| 2026-11-30 19:30 | posts/2026-11-30-paycheck-insights.jpg | pin #445718978 |
