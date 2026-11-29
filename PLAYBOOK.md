@@ -3,17 +3,25 @@
 Shop: https://www.etsy.com/shop/MethodNMargins · Instagram: @methodnmargin
 Metricool brand id (blogId): 7266413 · timezone Asia/Riyadh
 
-## Daily routine (what the scheduled run does)
+## FREE PLAN LIMIT — read first
+Metricool is on the **Free plan: max 20 published posts per calendar month** (an Instagram post and a Pinterest pin count as 2). Posts over the limit fail with "You have reached your Metricool account limit". So:
+- **Fixed monthly calendar (20 per month):**
+  - Pinterest pins on days **1, 3, 5, 7, 9, 11, 13, 15, 18, 21, 24, 27** at **12:30** Asia/Riyadh (12 pins)
+  - Instagram posts on days **2, 6, 10, 14, 17, 20, 23, 28** at **10:00** (12:00 on Sat/Sun) (8 posts)
+- Each slot gets its OWN image (do not post the same image on both networks). Never schedule a 21st post in a month: count that month's scheduled + published posts in Metricool getScheduledPosts first.
+- If the owner later upgrades Metricool to a paid plan, he will say so; only then go back to more posts.
+
+## Routine (what the scheduled run does)
 1. `git pull`. Read this file and `LOG.md`.
-2. **5 posts per day.** Daily slots (Asia/Riyadh): **10:00, 12:00, 14:00, 17:00, 19:00** (from Metricool best-time data). Make sure every slot of **tomorrow and the day after** has a post (check `LOG.md` and Metricool `getScheduledPosts`). Create only the missing slots (normally 5 per run, at most 10).
-3. For each missing slot: alternate products slot by slot (P, B, P, B, P one day, then B, P, B, P, B the next), pick a hook/feature that is not yet in `LOG.md` (all 5 posts of a day must use different features and different layouts), write `tools/batch_YYYY-MM-DD.py` with all the day's posts (copy the style of `tools/batch_2026-11-26.py`, `from lib import *`), run it → `posts/YYYY-MM-DD-<product>-<slug>.jpg`.
-4. Look at the rendered image (Read it) before publishing: no overlaps, no cut-off text, no text running off the edge, headline ≤ 2 lines, nothing repeated inside one image (e.g. the same number shown twice), every claim true (see facts below).
-5. Commit + push (`git -c push.negotiate=true push`). Image URL = `https://raw.githubusercontent.com/HumairaSubhan/methodnmargin-posts/main/posts/<file>.jpg`. Check it returns 200 with curl before scheduling.
-6. Schedule with Metricool `createScheduledPost`: network instagram, type POST, the image URL, caption, publicationDate `{dateTime:"YYYY-MM-DDTHH:00:00", timezone:"Asia/Riyadh"}` at the slot time. autoPublish true.
-7. Add a line to `LOG.md`, commit, push.
+2. Look at the calendar slots in the **next 10 days**. Check Metricool getScheduledPosts for that range. Create only the slots that are missing (usually 2–5 per run). If nothing is missing, stop and say so.
+3. For each missing slot: one product only, alternate products (look at the previous slot in LOG.md), a feature/hook not used in the last 15 posts, a different layout from the last 7. Write `tools/batch_YYYY-MM-DD.py` (`from lib import *`, copy the style of `tools/batch_2026-11-26b.py`), render to `posts/YYYY-MM-DD-<product>-<slug>.jpg`.
+4. Look at every rendered image (Read it): no overlaps, no cut-off or wrapped headline, no empty gaps, nothing repeated inside an image, every claim true (facts below).
+5. Commit + push (`git -c push.negotiate=true push`). Image URL = `https://raw.githubusercontent.com/HumairaSubhan/methodnmargin-posts/main/posts/<file>.jpg`.
+6. Schedule with Metricool `createScheduledPost` (instagram: type POST, caption rules below; pinterest: rules below), autoPublish true, at the slot time.
+7. Add a line per post to `LOG.md`, commit, push.
 
 ## Pinterest (drives Etsy clicks; links are clickable there)
-- After scheduling each Instagram post, also schedule the SAME image as a Pinterest pin, 30 minutes later, network "pinterest", with pinterestData: boardId = **"1072560536196882359"** (the board "ADHD Budgeting."), pinTitle (≤ 100 chars, keyword-rich, e.g. "ADHD Paycheck Planner: know what's safe to spend until payday"), pinLink = https://www.etsy.com/shop/MethodNMargins, pinNewFormat true; text = 1–2 plain sentences with keywords (no hashtags); mediaAltText describing the image.
+- Pins (only on the pin days of the calendar above) use network "pinterest" and pinterestData: boardId = **"1072560536196882359"** (the board "ADHD Budgeting."), pinTitle (≤ 100 chars, keyword-rich, e.g. "ADHD Paycheck Planner: know what's safe to spend until payday"), pinLink = https://www.etsy.com/shop/MethodNMargins, pinNewFormat true; text = 1–2 plain sentences with keywords (no hashtags); mediaAltText describing the image.
 - If Metricool says that board id is invalid, send boardId "ADHD Budgeting" once: the error lists the boards; use the id of the ADHD Budgeting board. Never pin ADHD posts to the "Small Business ..." boards.
 - Log pins in LOG.md with their Metricool id.
 

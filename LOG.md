@@ -55,3 +55,25 @@
 | 2026-11-30 14:30 | posts/2026-11-30-paycheck-net-worth.jpg | pin #445718957 |
 | 2026-11-30 17:30 | posts/2026-11-30-budget-quick-log.jpg | pin #445718969 |
 | 2026-11-30 19:30 | posts/2026-11-30-paycheck-insights.jpg | pin #445718978 |
+
+## 2026-11-29: Metricool free-plan limit (20/month) reached on 27 Nov. Posts and pins dated 28–30 Nov failed and were NOT published.
+## December 2026 (free plan, 20 posts). Reused unpublished 28–30 Nov designs:
+| Date / time (Riyadh) | Network | Image | Metricool |
+|---|---|---|---|
+| 2026-12-01 12:30 | Pinterest | posts/2026-11-30-paycheck-pay-once.jpg | #446315883 |
+| 2026-12-02 10:00 | Instagram | posts/2026-11-30-budget-sinking-funds.jpg | #446315893 |
+| 2026-12-03 12:30 | Pinterest | posts/2026-11-29-budget-impulse.jpg | #446315906 |
+| 2026-12-05 12:30 | Pinterest | posts/2026-11-29-paycheck-debt-free-date.jpg | #446315920 |
+| 2026-12-06 12:00 | Instagram | posts/2026-11-28-paycheck-next-3.jpg | #446315941 |
+| 2026-12-07 12:30 | Pinterest | posts/2026-11-28-budget-set-aside.jpg | #446315956 |
+| 2026-12-09 12:30 | Pinterest | posts/2026-11-29-paycheck-plan-spending.jpg | #446315968 |
+| 2026-12-10 10:00 | Instagram | posts/2026-11-28-budget-subscriptions.jpg | #446315977 |
+| 2026-12-11 12:30 | Pinterest | posts/2026-11-29-budget-envelopes.jpg | #446316393 |
+| 2026-12-13 12:30 | Pinterest | posts/2026-11-28-paycheck-bills-per-paycheck.jpg | #446316411 |
+| 2026-12-14 10:00 | Instagram | posts/2026-11-30-budget-quick-log.jpg | #446316425 |
+| 2026-12-15 12:30 | Pinterest | posts/2026-11-30-paycheck-insights.jpg | #446316442 |
+| 2026-12-17 10:00 | Instagram | posts/2026-11-30-paycheck-net-worth.jpg | #446316457 |
+| 2026-12-18 12:30 | Pinterest | posts/2026-11-28-budget-overspent.jpg | #446316475 |
+| 2026-12-28 10:00 | Instagram | posts/2026-11-29-paycheck-monthly-review.jpg | #446316486 |
+Still open in December (new designs needed): Instagram 20 (Sun 12:00), 23; Pinterest 21, 24, 27.
+
