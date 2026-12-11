@@ -73,3 +73,7 @@ Sample: Vanilla Soy Candle, true cost $9.80, recommended $20.95, 40% target, bre
 - 2 reels a day: 12:00 and 19:00 Riyadh → IG Reel + TikTok + YouTube Short + Pinterest video pin (TikTok needs tiktokData.title; mark commercialContentOwnBrand true).
 - Images: 2 a day IG + Pinterest, 3 a day Pinterest only.
 - Reel style the owner approved: light cream backgrounds with soft circles (like the image posts), app inside a laptop, camera zooms, cursor clicks/typing, pop-out number cards, Epidemic Sound SFX set v2 + jazz piano beat (see LOG "SFX v2"). Renderer tools/reels/reel3.py, mixer tools/reels/mix2.py. Every caption carries the product's Etsy listing link.
+
+
+## Reel music (owner, 11 Dec 2026)
+Use the Piano Beat loop (Epidemic 18544e4f-944e-41fc-82f0-f9c3ffbf39eb), kept LOW (-21 dB in mix3.py). The jazz loop was rejected as "too weird". Re-download every track for every new video.

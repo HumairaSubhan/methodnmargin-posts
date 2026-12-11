@@ -158,3 +158,15 @@ Next free reel slots: 2026-12-14 12:00 and 19:00. Every product has had one reel
 | 2026-12-14 12:00 | Pricing 2 "Using Etsy Offsite Ads?" (live preset switch $20.95 → $29.95) videos/2026-12-14-reel-pricing-offsite-ads.mp4 | #464181505 · #464181533 |
 | 2026-12-14 19:00 | Debt 2 "Buying it on a credit card?" (What if lab: $120 → $152.60, 48-hour rule) videos/2026-12-14-reel-debt-real-cost.mp4 | #464181565 · #464181588 |
 Note: reel3 renderer drops the 3D perspective once the laptop lands (avoids GPU tiling); preview sheets of adjacent frames can look "doubled" — check single frames.
+
+## 11 Dec 2026, music change (owner: "song too weird" → picked Option C, "keep it low")
+- Music is now Epidemic "Musical, Loop, Beat, Piano, Straight, Logo" (18544e4f-944e-41fc-82f0-f9c3ffbf39eb), looped on bar lines, music -21 dB (was jazz loop at -12). Mixer: tools/reels/mix3.py.
+- Fixed bug: old mixes cut the audio 2-3.5 s before the video ended (sidechain ended early). Now audio runs to the end.
+- Remixed and re-uploaded every unpublished reel:
+  - 11 Dec Pricing → videos/2026-12-11-reel-pricing-v4.mp4, moved 20:00 → 21:30 Riyadh (#464191752 · #464191797)
+  - 12 Dec 12:00 Debt → 2026-12-12-reel-debt-v4.mp4 (#464204445 · #464204473)
+  - 12 Dec 19:00 Budget → 2026-12-12-reel-budget-v3.mp4 (#464204492 · #464204512)
+  - 13 Dec 12:00 Goal → 2026-12-13-reel-goal-v3.mp4 (#464204540 · #464204559)
+  - 13 Dec 19:00 Paycheck → 2026-12-13-reel-paycheck-v2.mp4 (#464204581 · #464204606)
+  - 14 Dec 12:00 Pricing Offsite → 2026-12-14-reel-pricing-offsite-ads-v2.mp4 (#464204631 · #464204650)
+  - 14 Dec 19:00 Debt real cost → 2026-12-14-reel-debt-real-cost-v2.mp4 (#464204682 · #464204706)
