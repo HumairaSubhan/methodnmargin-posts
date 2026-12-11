@@ -127,3 +127,9 @@ Renderer tools/reels/reel3.py (light themes, in-screen pop-up windows). Same Epi
 ## 2026-12-11 — SFX v2 (owner said the first SFX were bad)
 New set on all 4 reels: airy clean whoosh (89724499), glass UI pop (9da883ac), modern bass stinger hit (6d857005), soft score-counting ticks (ce247531), melodic UI success (aaa20ea0), cash register (pricing only), same Apple mouse click + keyboard typing, music "Musical, Loop, Jazz, Simple Beat, Piano, Bass" (4fb27a1b, 12 s loop). Removed: sticker pop on hook, boom on end card. Mixer tools/reels/mix2.py.
 Files: videos/2026-12-11-reel-pricing-v3.mp4 (scheduled 11 Dec 20:00 Riyadh, posts moved +1h), -debt-v3.mp4 (scheduled 12 Dec 12:00), -budget-v2.mp4, -goal-v2.mp4 (not scheduled yet).
+| Date / time (Riyadh) | Network | Product | File | Metricool |
+|---|---|---|---|---|
+| 2026-12-13 12:00 | IG Reel + TikTok + YouTube Short | Budget reel | videos/2026-12-11-reel-budget-v2.mp4 | #464142236 |
+| 2026-12-13 12:00 | Pinterest video (ADHD) | Budget reel | videos/2026-12-11-reel-budget-v2.mp4 | #464142253 |
+| 2026-12-14 12:00 | IG Reel + TikTok + YouTube Short | Goal reel | videos/2026-12-11-reel-goal-v2.mp4 | #464142301 |
+| 2026-12-14 12:00 | Pinterest video (ADHD) | Goal reel | videos/2026-12-11-reel-goal-v2.mp4 | #464142363 |
