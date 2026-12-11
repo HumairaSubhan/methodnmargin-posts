@@ -77,3 +77,14 @@
 | 2026-12-28 10:00 | Instagram | posts/2026-11-29-paycheck-monthly-review.jpg | #446316486 |
 Still open in December (new designs needed): Instagram 20 (Sun 12:00), 23; Pinterest 21, 24, 27.
 
+
+## 2026-12-11 — new daily plan (images only; 5 products). Product listing link in every caption + pinLink.
+| Date / time (Riyadh) | Network | Product | Hook / format | File | Metricool |
+|---|---|---|---|---|---|
+| 2026-12-11 12:00 | Instagram | Goal 2027 | "New Year goals gone by February?" · cream, left hook, 3-card Today strip + red "Check-ins in Jan & Feb" tag + 3 white step cards | posts/2026-12-11-goal-new-year-goals.jpg | #463533741 |
+| 2026-12-11 12:00 | Pinterest (ADHD) | Goal 2027 | same | posts/2026-12-11-goal-new-year-goals.jpg | #463533756 |
+| 2026-12-11 14:00 | Pinterest (SB Finance) | Pricing | "Pricing on Etsy? Know these 4 numbers." · cream, numbered list left + tall result panel right + teal tag | posts/2026-12-11-pricing-4-numbers.jpg | #463533773 |
+| 2026-12-11 16:00 | Pinterest (ADHD) | Paycheck | "Broke before next payday?" · navy, cream checklist card "Do this every payday" + tilted left-to-spend card | posts/2026-12-11-paycheck-payday-routine.jpg | #463533784 |
+| 2026-12-11 18:00 | Instagram | Debt | "Debt feels endless? Give it an end date." · slate, left hook + 3 teal numbered steps + payoff plan screenshot | posts/2026-12-11-debt-end-date.jpg | #463533803 |
+| 2026-12-11 18:00 | Pinterest (ADHD) | Debt | same | posts/2026-12-11-debt-end-date.jpg | #463533808 |
+| 2026-12-11 20:00 | Pinterest (ADHD) | Budget | "Give every dollar a job." · cream, 3 rows (job text left, real budget tile right) | posts/2026-12-11-budget-every-dollar-a-job.jpg | #463533822 |

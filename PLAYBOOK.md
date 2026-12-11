@@ -48,3 +48,23 @@ Safe to spend today (everyday envelope money left ÷ days left; spend less today
 NOT in the app (never claim): charts/insights, CSV/PDF export, reminders/notifications, calendar export, voice logging, automatic backup.
 Sample data: safe to spend $46.93, money in $4,200, set aside $1,781.99, in envelopes $1,010.
 Good shots: e-hero, e-envelopes, e-setaside, e-goal, e-debt, e-sub1/2, e-fund1/2, s-afford, s-cooloff, s-logspend, s-checkin, s-recovery, s-usedup, p-today, p-focus, p-budget, p-bills, p-habits, p-th-* themes, d-today, d-bills, d-budget.
+
+## Etsy listing links (put the right one in every caption + Pinterest pinLink)
+- Goal Planner 2027: https://www.etsy.com/listing/4632940962/adhd-goal-planner-2027-digital-habit
+- Debt Payoff Tracker: https://www.etsy.com/listing/4630424586/adhd-debt-payoff-tracker-app-snowball
+- Pricing App (Etsy Pricing Calculator): https://www.etsy.com/listing/4593765609/product-pricing-app-for-small-business
+- Budget Planner: https://www.etsy.com/listing/4623156731/adhd-budget-planner-app-safe-to-spend
+- Paycheck Planner: https://www.etsy.com/listing/4618516549/adhd-paycheck-budget-planner-app-for
+Boards: ADHD products -> 1072560536196882359; Pricing App -> 1072560536196828564 (Small Business Finance & Spreadsheets).
+
+## Product facts — ADHD Goal Planner 2027 (assets/goal/) · palette cream #F1EADF, ink #1C1C1C, blue #2456E0, red accent #D23A2E
+Offline single HTML file, no account, free demo, YouTube tutorial. Up to 3 goals at a time (extras on a Someday list, "Make it a goal"). Goal types: habit, number, money, milestone. "Stop…" goals get a start-goal suggestion. Word of the year. If–then plan, 2-minute version, first tiny step. Today: one tiny step per goal, Mark done, 2-min, Add money / Add 1, Log progress (L). No streaks: "22 of the last 30 days", totals never reset, missed days fixable from calendar. Make it smaller, pause a goal, finish date at current pace. 2-minute weekly review (3 questions + next week's tiny steps). Fresh start any day (keep/smaller/pause/swap). Check-ins mid-January and early February. My year, rewards & badges, printables, backups. iPhone/iPad NOT recommended (use computer or Android) — never claim iPhone.
+Sample: Maya, word "Steady", Eat fruit with lunch 22/30, $860 of $2,000 emergency fund (43%), 5 of 12 books.
+
+## Product facts — ADHD Debt Payoff Tracker (assets/debt/) · palette slate #27344F, teal #8CCFC2 / #2F7D74
+Offline single file, pay once, no subscription, no account, no bank login, works on computer and phone browsers (Add to Home Screen). Debt-free date on Home, interest clock (cost today, days/weeks/months to go), "What should I do right now?" up to 3 steps, Focus/Full, Log payment (N), search Ctrl+K, undo, hide amounts. Debts: types incl. card, student, car, medical, BNPL; APR, minimum (fixed or card style), due day, credit limit, mine/partner/joint. Payoff plan methods: Avalanche, Snowball, Quick-win hybrid, Cash flow, Credit score, My order; "Which method suits me?"; monthly budget slider; strategy race; saved vs minimums. Payments, statement import (CSV/XLSX template), What if lab, progress/rewards/celebrations, calendar & reminders (in-app), tools, themes, backups.
+Sample: Maya, Dec 2028 debt free, $1,850/month, Snowball, 23% paid off, first debt gone Dec 2026 (Laptop), saved vs minimums $11,667.52.
+
+## Product facts — Pricing App v2 / "Etsy Pricing Calculator" (assets/pricing/) · palette dark #0F2230, teal #14A39A, cream #F5F0E6, gold #E3B65A
+Offline single HTML file, no login, no subscription, no spreadsheet needed. True cost per unit (materials, packaging, labor, overhead, shipping of supplies, units per batch, wastage). Where do you sell? one tap: Etsy, Etsy + Offsite Ads, Shopify, Amazon Handmade, Custom (fees vary by country; check). Target margin or markup. Shipping: none / buyer pays / free. Results: recommended price, margin meter vs goal, profit per unit, markup, break-even price, break-even discount, units to cover monthly costs, wholesale price/profit, "How we got here". Price comparison table + chart, batch cost builder, price simulator, saved products (avg/best/lowest margin, search, sort, duplicate), CSV/JSON export, print/PDF report, 5 themes light+dark. Designed for desktop; adapts to tablet/phone. Not a tax tool.
+Sample: Vanilla Soy Candle, true cost $9.80, recommended $20.95, 40% target, break-even $11.33.
