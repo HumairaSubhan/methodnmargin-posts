@@ -88,3 +88,10 @@ Still open in December (new designs needed): Instagram 20 (Sun 12:00), 23; Pinte
 | 2026-12-11 18:00 | Instagram | Debt | "Debt feels endless? Give it an end date." · slate, left hook + 3 teal numbered steps + payoff plan screenshot | posts/2026-12-11-debt-end-date.jpg | #463533803 |
 | 2026-12-11 18:00 | Pinterest (ADHD) | Debt | same | posts/2026-12-11-debt-end-date.jpg | #463533808 |
 | 2026-12-11 20:00 | Pinterest (ADHD) | Budget | "Give every dollar a job." · cream, 3 rows (job text left, real budget tile right) | posts/2026-12-11-budget-every-dollar-a-job.jpg | #463533822 |
+
+## 2026-12-11 — Reels (made, NOT scheduled yet: waiting for paid Metricool + TikTok/YouTube connection)
+| File | Product | Hook / format | Length |
+|---|---|---|---|
+| videos/2026-12-11-reel-pricing-underpricing.mp4 | Pricing | "Underpricing on Etsy?" · dark teal, 3 steps (true cost → tap Etsy fees → margin + price, break-even tag) · pan/zoom on real screens, gold highlight boxes, end card "Stop guessing. Price it right." | 20.2 s |
+| videos/2026-12-11-reel-debt-no-end.mp4 | Debt | "Debt with no end in sight?" · slate, 3 steps (list debts → Snowball/Avalanche → monthly budget) → "December 2028" reveal, end card "Get debt free. The ADHD way." | 21.8 s |
+Both: 1080×1920, 30 fps, H.264 veryfast, silent AAC track (no music/SFX — add trending audio in-app or via Metricool audioConfiguration). Renderer: tools/reels/reel.py.
