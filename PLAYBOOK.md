@@ -68,3 +68,8 @@ Sample: Maya, Dec 2028 debt free, $1,850/month, Snowball, 23% paid off, first de
 ## Product facts — Pricing App v2 / "Etsy Pricing Calculator" (assets/pricing/) · palette dark #0F2230, teal #14A39A, cream #F5F0E6, gold #E3B65A
 Offline single HTML file, no login, no subscription, no spreadsheet needed. True cost per unit (materials, packaging, labor, overhead, shipping of supplies, units per batch, wastage). Where do you sell? one tap: Etsy, Etsy + Offsite Ads, Shopify, Amazon Handmade, Custom (fees vary by country; check). Target margin or markup. Shipping: none / buyer pays / free. Results: recommended price, margin meter vs goal, profit per unit, markup, break-even price, break-even discount, units to cover monthly costs, wholesale price/profit, "How we got here". Price comparison table + chart, batch cost builder, price simulator, saved products (avg/best/lowest margin, search, sort, duplicate), CSV/JSON export, print/PDF report, 5 themes light+dark. Designed for desktop; adapts to tablet/phone. Not a tax tool.
 Sample: Vanilla Soy Candle, true cost $9.80, recommended $20.95, 40% target, break-even $11.33.
+
+## Current daily plan (owner, 11 Dec 2026 — overrides the handoff)
+- 2 reels a day: 12:00 and 19:00 Riyadh → IG Reel + TikTok + YouTube Short + Pinterest video pin (TikTok needs tiktokData.title; mark commercialContentOwnBrand true).
+- Images: 2 a day IG + Pinterest, 3 a day Pinterest only.
+- Reel style the owner approved: light cream backgrounds with soft circles (like the image posts), app inside a laptop, camera zooms, cursor clicks/typing, pop-out number cards, Epidemic Sound SFX set v2 + jazz piano beat (see LOG "SFX v2"). Renderer tools/reels/reel3.py, mixer tools/reels/mix2.py. Every caption carries the product's Etsy listing link.

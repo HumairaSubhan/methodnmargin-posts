@@ -133,3 +133,14 @@ Files: videos/2026-12-11-reel-pricing-v3.mp4 (scheduled 11 Dec 20:00 Riyadh, pos
 | 2026-12-13 12:00 | Pinterest video (ADHD) | Budget reel | videos/2026-12-11-reel-budget-v2.mp4 | #464142253 |
 | 2026-12-14 12:00 | IG Reel + TikTok + YouTube Short | Goal reel | videos/2026-12-11-reel-goal-v2.mp4 | #464142301 |
 | 2026-12-14 12:00 | Pinterest video (ADHD) | Goal reel | videos/2026-12-11-reel-goal-v2.mp4 | #464142363 |
+
+## DAILY PLAN CHANGE (owner, 11 Dec): 2 REELS A DAY (12:00 + 19:00 Riyadh) on IG Reel + TikTok + YouTube Short + Pinterest video. Images stay 2 IG+Pinterest + 3 Pinterest-only.
+Reel schedule now (Riyadh):
+| Date / time | Reel | Metricool (IG/TT/YT · Pinterest) |
+|---|---|---|
+| 2026-12-11 20:00 | Pricing (v3 sound) | #464095777 · #464095822 |
+| 2026-12-12 12:00 | Debt (v3 sound) | #464100247 · #464100291 |
+| 2026-12-12 19:00 | Budget (v2 sound) | #464144675 · #464144705 |
+| 2026-12-13 12:00 | Goal (v2 sound) | #464144719 · #464144737 |
+| 2026-12-13 19:00 | Paycheck (videos/2026-12-11-reel-paycheck.mp4, "Broke before payday again?") | #464148760 · #464148793 |
+Next free reel slots: 2026-12-14 12:00 and 19:00. Every product has had one reel; next round = new angles.
