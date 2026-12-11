@@ -78,21 +78,26 @@ posts['2026-12-13-budget-import-csv']=page(f'''<div class="a" style="inset:0;bac
 {img(B+'s-importbank.png',465,490,560,r=26,z=4)}
 {cta(GD,'#fff','ADHD BUDGET PLANNER · SHOP NOW')}''')
 
-# ---------- 5. Paycheck (Pinterest): free trials -> subscriptions page + trial card
-posts['2026-12-13-paycheck-free-trials']=page(f'''<div class="a" style="inset:0;background:linear-gradient(180deg,#1C3767,{NV} 70%)"></div>
+# ---------- 5. Paycheck (Pinterest): free trials -> one big trial card with numbered parts (no laptop, nothing repeated)
+CW=940; cs=CW/1032
+badge=lambda n,x,y: f'<div class="a" style="left:{x}px;top:{y}px;width:60px;height:60px;border-radius:50%;background:{GOLD};color:{NV};font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center;z-index:8;box-shadow:0 10px 20px -8px rgba(0,0,0,.6)">{n}</div>'
+leg=lambda n,t,s: f'<div style="flex:1;display:flex;gap:14px;align-items:flex-start"><span style="width:44px;height:44px;border-radius:50%;background:{GOLD};color:{NV};font-size:23px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex:none">{n}</span><div><div style="font-size:30px;line-height:36px;font-weight:700;color:#fff">{t}</div><div style="font-size:23px;line-height:30px;font-weight:500;color:#C9D3E6;margin-top:4px">{s}</div></div></div>'
+posts['2026-12-13-paycheck-free-trials-v2']=page(f'''<div class="a" style="inset:0;background:linear-gradient(180deg,#1C3767,{NV} 70%)"></div>
 {brand('#AFC0DD')}
 <div class="a" style="left:60px;right:60px;top:110px;text-align:center;z-index:5;color:#fff">
  <div style="{pillsty};background:{GOLD};color:{NV}">ADHD PAYCHECK PLANNER</div>
  <div style="font-family:L;font-weight:700;font-size:94px;line-height:100px;letter-spacing:-.02em;margin-top:24px">Free trials that</div>
  <div style="font-family:L;font-style:italic;font-weight:600;font-size:96px;line-height:104px;color:{GOLD};letter-spacing:-.02em">turn into charges?</div>
 </div>
-<div class="a" style="left:70px;right:70px;top:420px;z-index:5;display:flex;gap:14px;justify-content:center">
- <span style="background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);color:#fff;font-size:25px;font-weight:600;padding:12px 24px;border-radius:999px">1 · Add the end date</span>
- <span style="background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);color:#fff;font-size:25px;font-weight:600;padding:12px 24px;border-radius:999px">2 · Note how to cancel</span>
- <span style="background:{GOLD};color:{NV};font-size:25px;font-weight:700;padding:12px 24px;border-radius:999px">3 · Cancel or keep</span>
+{img(P+'s-subdecide.png',70,478,CW,r=30,z=5)}
+{badge('1',30,610)}
+{badge('2',30,701)}
+{badge('3',30,842)}
+<div class="a" style="left:70px;right:70px;top:{478+round(508*cs)+64}px;z-index:5;display:flex;gap:22px">
+ {leg('1','End date','So it can’t sneak up.')}
+ {leg('2','How to cancel','Saved right there.')}
+ {leg('3','Cancel or keep','Kept ones become bills.')}
 </div>
-{lap(P+'d-subs.png',150,520,780,z=3)}
-{img(P+'s-subdecide.png',300,860,620,r=24,z=6,rot=-2)}
 {cta(GOLD,NV,'ADHD PAYCHECK PLANNER · SHOP NOW')}''')
 
 if __name__=='__main__':

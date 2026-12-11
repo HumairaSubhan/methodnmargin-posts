@@ -151,7 +151,7 @@ Next free reel slots: 2026-12-14 12:00 and 19:00. Every product has had one reel
 | 2026-12-13 09:00 | Pinterest (ADHD) | Goal | "Pick one word for 2027." · 12 word chips + hero crop + red tag | posts/2026-12-13-goal-word-of-year.jpg | #464161617 |
 | 2026-12-13 10:00 | Instagram | Debt | "Which debt do I pay first?" · Snowball vs Avalanche cards + laptop | posts/2026-12-13-debt-which-first.jpg | #464161637 |
 | 2026-12-13 10:00 | Pinterest (ADHD) | Debt | same | posts/2026-12-13-debt-which-first.jpg | #464161667 |
-| 2026-12-13 14:00 | Pinterest (ADHD) | Paycheck | "Free trials that turn into charges?" · 3 step chips + laptop trials page + trial card | posts/2026-12-13-paycheck-free-trials.jpg | #464161690 |
+| 2026-12-13 14:00 | Pinterest (ADHD) | Paycheck | "Free trials that turn into charges?" · 3 step chips + laptop trials page + trial card | posts/2026-12-13-paycheck-free-trials-v2.jpg (v1 had repeated trial + cut laptop; replaced) | #464161690 |
 | 2026-12-13 18:00 | Instagram | Pricing | "Holiday sale coming? Know your limit." · 3 stat cards + results rows, break-even discount highlighted | posts/2026-12-13-pricing-holiday-sale.jpg | #464161707 |
 | 2026-12-13 18:00 | Pinterest (SB Finance) | Pricing | same | posts/2026-12-13-pricing-holiday-sale.jpg | #464161723 |
 | 2026-12-13 20:00 | Pinterest (ADHD) | Budget | "Hate logging every purchase?" · steps left + Import bank CSV window | posts/2026-12-13-budget-import-csv.jpg | #464161738 |
