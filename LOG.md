@@ -155,3 +155,6 @@ Next free reel slots: 2026-12-14 12:00 and 19:00. Every product has had one reel
 | 2026-12-13 18:00 | Instagram | Pricing | "Holiday sale coming? Know your limit." · 3 stat cards + results rows, break-even discount highlighted | posts/2026-12-13-pricing-holiday-sale.jpg | #464161707 |
 | 2026-12-13 18:00 | Pinterest (SB Finance) | Pricing | same | posts/2026-12-13-pricing-holiday-sale.jpg | #464161723 |
 | 2026-12-13 20:00 | Pinterest (ADHD) | Budget | "Hate logging every purchase?" · steps left + Import bank CSV window | posts/2026-12-13-budget-import-csv.jpg | #464161738 |
+| 2026-12-14 12:00 | Pricing 2 "Using Etsy Offsite Ads?" (live preset switch $20.95 → $29.95) videos/2026-12-14-reel-pricing-offsite-ads.mp4 | #464181505 · #464181533 |
+| 2026-12-14 19:00 | Debt 2 "Buying it on a credit card?" (What if lab: $120 → $152.60, 48-hour rule) videos/2026-12-14-reel-debt-real-cost.mp4 | #464181565 · #464181588 |
+Note: reel3 renderer drops the 3D perspective once the laptop lands (avoids GPU tiling); preview sheets of adjacent frames can look "doubled" — check single frames.
