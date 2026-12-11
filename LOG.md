@@ -123,3 +123,7 @@ TikTok needs tiktokData.title. TikTok posts marked commercialContentOwnBrand=tru
 | videos/2026-12-11-reel-budget.mp4 | Budget | "What can I spend today, really?" → set aside $1,781.99 → envelopes $1,010 → click Today, $46.93 safe-to-spend count-up → click "Can I afford this?", modal pops, "Yes, it fits" + chime → end "Know what's safe to spend today." | 18.6 s |
 | videos/2026-12-11-reel-goal.mp4 | Goal 2027 | "Your 2027 goals? Make them stick." → 3 goal cards pop → tiny step + click Mark done ("Done today!") + chime, "A 2-minute version counts" → "22 of 30 days" count-up, totals never reset → end "One tiny step. Every day." | 17.0 s |
 Renderer tools/reels/reel3.py (light themes, in-screen pop-up windows). Same Epidemic Sound set, downloaded per video.
+
+## 2026-12-11 — SFX v2 (owner said the first SFX were bad)
+New set on all 4 reels: airy clean whoosh (89724499), glass UI pop (9da883ac), modern bass stinger hit (6d857005), soft score-counting ticks (ce247531), melodic UI success (aaa20ea0), cash register (pricing only), same Apple mouse click + keyboard typing, music "Musical, Loop, Jazz, Simple Beat, Piano, Bass" (4fb27a1b, 12 s loop). Removed: sticker pop on hook, boom on end card. Mixer tools/reels/mix2.py.
+Files: videos/2026-12-11-reel-pricing-v3.mp4 (scheduled 11 Dec 20:00 Riyadh, posts moved +1h), -debt-v3.mp4 (scheduled 12 Dec 12:00), -budget-v2.mp4, -goal-v2.mp4 (not scheduled yet).
