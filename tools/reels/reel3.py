@@ -110,7 +110,7 @@ function setT(t){{
   const fz=cl((z-1.03)/.25); $('#tf').style.opacity=fz; $('#bf').style.opacity=fz;
   // laptop entrance
   const li=back((t-C.laptop_in[0])/(C.laptop_in[1]-C.laptop_in[0]));
-  $('#lap').style.transform=`perspective(1800px) translateY(${{(1-li)*1300}}px) rotateX(${{(1-cl(li))*38}}deg)`;
+  $('#lap').style.transform=(t>C.laptop_in[1]+0.05)?'none':`perspective(1800px) translateY(${{(1-li)*1300}}px) rotateX(${{(1-cl(li))*38}}deg)`;
   // screens
   const sc=$$('.scr'); let cur=0; C.screens_t.forEach((st,i)=>{{if(t>=st) cur=i}});
   sc.forEach((im,i)=>{{let o=0; if(i===cur){{o=cl((t-C.screens_t[i])/.18); if(i===0)o=1;}} else if(i===cur-1){{o=1}} im.style.opacity=o; im.style.zIndex=i===cur?2:1;}});
@@ -138,7 +138,7 @@ function setT(t){{
   for(const e of $$('.co')){{const a=JSON.parse(e.dataset.a); const qi=back((t-a[0])/.45), qo=eo((t-a[1])/.25);
     e.style.opacity=cl((t-a[0])/.15)*(1-qo); e.style.transform=`translateX(-50%) scale(${{(.55+.45*qi)*(1-.2*qo)}}) rotate(${{(1-cl(qi))*-4}}deg)`;
     const cnt=a[6]; if(cnt){{const v=e.querySelector('.cov'), p=cl((t-cnt.t0)/(cnt.t1-cnt.t0)); const sb=e.querySelector('.cos'); if(sb) sb.style.opacity=cl((t-cnt.t1)/.2);
-      if(cnt.type==='money') v.textContent=fmtMoney(cnt.to*(1-Math.pow(1-p,2.2)));
+      if(cnt.type==='money') v.textContent=fmtMoney((cnt.from||0)+(cnt.to-(cnt.from||0))*(1-Math.pow(1-p,2.2)));
       if(cnt.type==='list') v.textContent=cnt.list[Math.min(cnt.list.length-1,Math.floor(Math.pow(p,.8)*cnt.list.length))];}}}}
   // hook
   const [h0]=[C.hook_out]; const hk=$('#hook'); const ho=eo((t-h0)/.35); hk.style.opacity=1-ho; hk.style.transform=`translateY(${{-ho*260}}px)`;
@@ -257,7 +257,53 @@ PAY = dict(dur=16.2, colors=dict(bg='#F6F1E6', ink='#13264A', muted='#5E6B82', a
        ['click', 7.25, 6], ['typing', 7.35, 0], ['counter', 8.15, -4], ['pop', 8.87, -5], ['whoosh', 8.95, -6], ['click', 9.7, 6], ['pop', 10.6, -6],
        ['chime', 10.75, -1], ['whoosh', 12.55, -6], ['pop', 13.6, -7], ['music', 0, -12]])
 
+# ---------------- PRICING 2: Offsite Ads (light) ----------------
+PR2 = dict(dur=17.0, colors=dict(bg='#F5F0E6', ink='#0F2230', muted='#5C6670', acc='#0F2230', accInk='#FFFFFF', c2='#14A39A', hl='#E3B65A', hlInk='#0F2230',
+                                 subBg='#14A39A', subInk='#FFFFFF', blob1='#D3EAE5', blob2='#EADFCB', blur=0, blobOp=.85,
+                                 coLabel='#14A39A', coVal='#0F2230', coBd='#E4DCC9', chipBg='rgba(15,34,48,.06)', chipBd='rgba(15,34,48,.25)', segBg='rgba(15,34,48,.12)'),
+  screens=[A + 'pricing/d-calculator.png', A + 'pricing/d-calculator-offsite.png'], screens_t=[0, 6.75],
+  hook=dict(l1='Using Etsy', l2='Offsite Ads?', sub='Your price should change', out=1.85, fs=128),
+  laptop_in=[1.85, 2.55],
+  cam=[[0] + FULL, [2.6] + FULL, [3.2] + F(2280, 480, 0, 2.2), [5.4] + F(2280, 480, 0, 2.2), [6.0] + F(1100, 2160, 1650, 2.0),
+       [8.6] + F(1100, 2160, 1650, 2.0), [9.2] + F(2280, 480, 0, 2.2), [12.2] + F(2280, 480, 0, 2.2),
+       [12.9, 0, 540, 974, .62], [17.0, 0, 540, 974, .64]],
+  ov=[], typing=[],
+  hl=[[3.35, 5.4, 2006, 376, 430, 186], [6.85, 8.6, 748, 2098, 292, 100], [7.3, 8.6, 606, 2192, 1236, 108], [9.6, 12.2, 2006, 376, 430, 186]],
+  cursor=dict(vis=[5.9, 7.6], path=[[5.9, 1400, 2400], [6.55, 895, 2150], [7.6, 905, 2160]]), clicks=[[6.6, 893, 2146]],
+  captions=[[2.6, 5.4, 'STEP 1', 'Price it', 'with Etsy fees.'], [5.4, 8.6, 'STEP 2', 'Tap Etsy +', 'Offsite Ads.'], [8.6, 12.2, 'RESULT', 'Your price', 'updates.']],
+  callouts=[[3.5, 5.35, 'ETSY FEES ONLY', '$20.95', 'at a 40% margin target', 120, None],
+            [7.4, 8.55, 'OFFSITE ADS', '+15% ad fee', '12% for shops over $10k a year', 100, None],
+            [9.7, 12.15, 'SAME 40% MARGIN TARGET', '$29.95', 'so the ad fee doesn’t eat your profit', 120, dict(type='money', **{'from': 20.95}, to=29.95, t0=9.75, t1=10.55)]],
+  progress=[[2.6, 5.4], [5.4, 8.6], [8.6, 12.2]], shake=[0.0, 0.42],
+  end=dict(t=12.2, product='ETSY PRICING CALCULATOR', l1='Stop guessing.', l2='Price it right.', chips=['Etsy, Shopify & Amazon fees', 'No subscription', 'Works offline'], fs=120),
+  sfx=[['impact', 0.0, -3], ['pop', 0.42, -5], ['whoosh', 1.75, -6], ['pop', 3.5, -5], ['whoosh', 5.3, -6], ['click', 6.6, 6], ['pop', 7.4, -5],
+       ['whoosh', 8.5, -6], ['counter', 9.75, -4], ['kaching', 10.55, -4], ['whoosh', 12.15, -6], ['pop', 13.2, -7], ['music', 0, -12]])
+
+# ---------------- DEBT 2: real cost of a credit card purchase (light) ----------------
+DB2 = dict(dur=18.2, colors=dict(bg='#EEF1F5', ink='#27344F', muted='#5E6B82', acc='#27344F', accInk='#FFFFFF', c2='#2F7D74', hl='#E9B44C', hlInk='#27344F',
+                                 subBg='#2F7D74', subInk='#FFFFFF', blob1='#D2E6E1', blob2='#DCE2EF', blur=0, blobOp=.9,
+                                 coLabel='#2F7D74', coVal='#27344F', coBd='#DDE3EC', chipBg='rgba(39,52,79,.06)', chipBd='rgba(39,52,79,.25)', segBg='rgba(39,52,79,.12)'),
+  screens=[A + 'debt/d-whatif-cash.png', A + 'debt/d-whatif-card.png'], screens_t=[0, 6.15],
+
+  hook=dict(l1='Buying it on', l2='a credit card?', sub='See the real price first', out=1.85, fs=126),
+  laptop_in=[1.85, 2.55],
+  cam=[[0] + FULL, [2.6] + FULL, [3.3] + F(1700, 1800, 800, 2.3), [14.8] + F(1700, 1800, 800, 2.3),
+       [15.5, 0, 540, 974, .62], [18.2, 0, 540, 974, .64]],
+  ov=[[0, 6.15, '<div style="width:640px;height:214px;background:#FFFFFF"></div>', 1376, 1804, 640, False]], typing=[[3.7, 4.25, 1436, 1730, 228, 56, '120', 30, 500, 'l', 2, 99]],
+  hl=[[3.5, 5.2, 1380, 1714, 308, 88], [6.25, 8.2, 1704, 1714, 308, 88], [8.55, 12.0, 1380, 1808, 628, 214], [12.4, 14.8, 1380, 2028, 632, 80]],
+  cursor=dict(vis=[5.3, 7.0], path=[[5.3, 1500, 2100], [6.0, 1860, 1760], [7.0, 1870, 1770]]), clicks=[[6.05, 1858, 1758]],
+  captions=[[2.6, 5.2, 'STEP 1', 'Type in', 'the price.'], [5.2, 8.2, 'STEP 2', 'Pick how', 'you’d pay.'], [8.2, 12.0, 'STEP 3', 'See the', 'real cost.'],
+            [12.0, 14.8, 'BONUS', 'Still want it?', 'Wait 48 hours.']],
+  callouts=[[4.4, 5.15, 'PRICE TAG', '$120', None, 120, None],
+            [8.7, 11.95, 'REAL COST WITH INTEREST', '$152.60', 'about 4 hours of work', 120, dict(type='money', **{'from': 120}, to=152.60, t0=8.75, t1=9.6)],
+            [12.55, 14.75, 'THE 48-HOUR RULE', 'Wish list first', 'check back in two days', 96, None]],
+  progress=[[2.6, 5.2], [5.2, 8.2], [8.2, 12.0], [12.0, 14.8]], shake=[0.0, 0.42],
+  end=dict(t=14.8, product='ADHD DEBT PAYOFF TRACKER', l1='Get debt free.', l2='The ADHD way.', chips=['Pay once', 'Works offline', 'Free demo'], fs=120),
+  sfx=[['impact', 0.0, -3], ['pop', 0.42, -5], ['whoosh', 1.75, -6], ['typing', 3.7, 0], ['pop', 4.4, -6], ['whoosh', 5.1, -6], ['click', 6.05, 6],
+       ['whoosh', 8.1, -6], ['counter', 8.75, -4], ['impact', 9.62, -10], ['whoosh', 11.9, -6], ['pop', 12.55, -5], ['chime', 12.6, -1],
+       ['whoosh', 14.75, -6], ['pop', 15.8, -7], ['music', 0, -12]])
+
 if __name__ == '__main__':
-    R = {'budget': BUD, 'goal': GOAL, 'paycheck': PAY}[sys.argv[1]]
+    R = {'budget': BUD, 'goal': GOAL, 'paycheck': PAY, 'pricing2': PR2, 'debt2': DB2}[sys.argv[1]]
     fr = [float(x) for x in sys.argv[3].split(',')] if len(sys.argv) > 3 else None
     render(sys.argv[1], R, fr)
