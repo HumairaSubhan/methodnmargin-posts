@@ -116,3 +116,10 @@ TikTok needs tiktokData.title. TikTok posts marked commercialContentOwnBrand=tru
 | 2026-12-12 18:00 | Instagram | Paycheck | "Budgeting isn't tracking every cent." · MYTH/FACT cards + laptop Plan spending | posts/2026-12-12-paycheck-myth-every-cent.jpg | #464073284 |
 | 2026-12-12 18:00 | Pinterest (ADHD) | Paycheck | same | posts/2026-12-12-paycheck-myth-every-cent.jpg | #464073301 |
 | 2026-12-12 20:00 | Pinterest (SB Finance) | Pricing | "3 pricing mistakes Etsy sellers make." · red-numbered list + price comparison table | posts/2026-12-12-pricing-3-mistakes.jpg | #464073317 |
+
+## 2026-12-11 — Reels batch 2 (light cream backgrounds like the image posts) — made, not scheduled yet
+| File | Product | Hook / format | Length |
+|---|---|---|---|
+| videos/2026-12-11-reel-budget.mp4 | Budget | "What can I spend today, really?" → set aside $1,781.99 → envelopes $1,010 → click Today, $46.93 safe-to-spend count-up → click "Can I afford this?", modal pops, "Yes, it fits" + chime → end "Know what's safe to spend today." | 18.6 s |
+| videos/2026-12-11-reel-goal.mp4 | Goal 2027 | "Your 2027 goals? Make them stick." → 3 goal cards pop → tiny step + click Mark done ("Done today!") + chime, "A 2-minute version counts" → "22 of 30 days" count-up, totals never reset → end "One tiny step. Every day." | 17.0 s |
+Renderer tools/reels/reel3.py (light themes, in-screen pop-up windows). Same Epidemic Sound set, downloaded per video.
