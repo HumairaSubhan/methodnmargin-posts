@@ -104,3 +104,15 @@ Renderer: tools/reels/reel2.py (laptop + camera + cursor/typing + callouts), mix
 | 2026-12-12 12:00 | Instagram Reel + TikTok + YouTube Short | Debt reel | videos/2026-12-11-reel-debt-v2.mp4 | #464044266 |
 | 2026-12-12 12:00 | Pinterest video (ADHD) | Debt reel | videos/2026-12-11-reel-debt-v2.mp4 | #464043803 |
 TikTok needs tiktokData.title. TikTok posts marked commercialContentOwnBrand=true (own-brand promo disclosure). Cover frame 1.5 s.
+
+## 2026-12-12 — images (Metricool Starter plan active from 11 Dec, no 20/month limit)
+| Date / time (Riyadh) | Network | Product | Hook / format | File | Metricool |
+|---|---|---|---|---|---|
+| 2026-12-12 09:00 | Pinterest (ADHD) | Goal | "Make habits stick, the ADHD way." · 4-item list left + tilted habit card right | posts/2026-12-12-goal-habits-stick.jpg | #464073204 |
+| 2026-12-12 10:00 | Instagram | Budget | "December spending on autopilot?" · steps left + Can I afford this? + cool-off list stacked right | posts/2026-12-12-budget-december-autopilot.jpg | #464073231 |
+| 2026-12-12 10:00 | Pinterest (ADHD) | Budget | same | posts/2026-12-12-budget-december-autopilot.jpg | #464073246 |
+| 2026-12-12 12:00 | IG Reel + TikTok + YT + Pinterest | Debt reel | (see reels) | videos/2026-12-11-reel-debt-v2.mp4 | #464044266 / #464043803 |
+| 2026-12-12 14:00 | Pinterest (ADHD) | Debt | "Paying only the minimum?" · 2 stat cards (Oct 2039 vs Dec 2028) + strategy race with highlights | posts/2026-12-12-debt-minimums-only.jpg | #464073266 |
+| 2026-12-12 18:00 | Instagram | Paycheck | "Budgeting isn't tracking every cent." · MYTH/FACT cards + laptop Plan spending | posts/2026-12-12-paycheck-myth-every-cent.jpg | #464073284 |
+| 2026-12-12 18:00 | Pinterest (ADHD) | Paycheck | same | posts/2026-12-12-paycheck-myth-every-cent.jpg | #464073301 |
+| 2026-12-12 20:00 | Pinterest (SB Finance) | Pricing | "3 pricing mistakes Etsy sellers make." · red-numbered list + price comparison table | posts/2026-12-12-pricing-3-mistakes.jpg | #464073317 |
