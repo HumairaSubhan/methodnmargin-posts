@@ -62,19 +62,19 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:Poppins;background:
 .cap{{position:absolute;left:70px;right:40px;top:200px;color:{c['ink']};z-index:40;opacity:0}}
 .pill{{display:inline-block;background:{c['acc']};color:{c['accInk']};font-weight:700;font-size:26px;letter-spacing:.18em;padding:10px 26px;border-radius:999px}}
 .c1{{font-family:L;font-weight:700;font-size:100px;line-height:108px;letter-spacing:-.02em;margin-top:22px}}
-.c2{{font-family:L;font-style:italic;font-weight:600;font-size:100px;line-height:108px;letter-spacing:-.02em;color:{c['acc']}}}
+.c2{{font-family:L;font-style:italic;font-weight:600;font-size:100px;line-height:108px;letter-spacing:-.02em;color:{c.get('c2',c['acc'])}}}
 .co{{position:absolute;left:50%;top:1330px;z-index:45;background:#fff;border:3px solid {c.get('coBd','transparent')};border-radius:40px;padding:30px 54px 34px;text-align:center;opacity:0;box-shadow:0 40px 70px -30px rgba(0,0,0,.75);min-width:640px;transform-origin:50% 0}}
 .col{{font-size:28px;font-weight:700;letter-spacing:.18em;color:{c['coLabel']}}}
 .cov{{font-family:L;font-weight:700;line-height:1.08;color:{c['coVal']};letter-spacing:-.02em;margin-top:6px;white-space:nowrap}}
 .cos{{font-size:32px;font-weight:600;color:#55606E;margin-top:4px}}
 #hook{{position:absolute;left:40px;right:40px;top:600px;text-align:center;color:{c['ink']};z-index:50}}
 .hw{{font-family:L;font-weight:700;font-size:{H.get('fs',138)}px;line-height:{H.get('fs',138)+10}px;letter-spacing:-.025em;display:block}}
-.hw.i{{font-style:italic;font-weight:600;color:{c['acc']}}}
+.hw.i{{font-style:italic;font-weight:600;color:{c.get('c2',c['acc'])}}}
 #hsub{{display:inline-block;margin-top:44px;background:{c.get('subBg',c['hl'])};color:{c.get('subInk',c['hlInk'])};font-size:46px;font-weight:700;padding:16px 38px;border-radius:999px}}
 #end{{position:absolute;left:40px;right:40px;top:200px;text-align:center;color:{c['ink']};z-index:50}}
 #end>*{{opacity:0}}
 .e1{{font-family:L;font-weight:700;font-size:{E.get('fs',120)}px;line-height:{E.get('fs',120)+8}px;letter-spacing:-.025em;margin-top:30px}}
-.e2{{font-family:L;font-style:italic;font-weight:600;font-size:{E.get('fs',120)}px;line-height:{E.get('fs',120)+12}px;letter-spacing:-.025em;color:{c['acc']}}}
+.e2{{font-family:L;font-style:italic;font-weight:600;font-size:{E.get('fs',120)}px;line-height:{E.get('fs',120)+12}px;letter-spacing:-.025em;color:{c.get('c2',c['acc'])}}}
 .chips{{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:30px}}
 .chip{{background:{c.get('chipBg','rgba(255,255,255,.12)')};border:2px solid {c.get('chipBd','rgba(255,255,255,.25)')};font-size:32px;font-weight:600;padding:10px 26px;border-radius:999px}}
 #bar{{position:absolute;left:70px;right:70px;top:1268px;z-index:50;display:flex;align-items:center;justify-content:center;gap:26px;background:{c['acc']};color:{c['accInk']};border-radius:34px;padding:28px 36px;opacity:0}}
@@ -230,7 +230,34 @@ GOAL = dict(dur=17.0, colors=dict(bg='#F1EADF', ink='#1C1C1C', muted='#6B655C', 
        ['pop', 4.45, -4], ['whoosh', 5.5, -6], ['pop', 6.3, -7], ['click', 7.55, 6], ['chime', 7.6, -1], ['pop', 8.0, -6], ['whoosh', 9.5, -6],
        ['counter', 10.5, -4], ['pop', 11.42, -3], ['whoosh', 13.35, -6], ['impact', 13.55, -8], ['pop', 14.4, -7], ['music', 0, -11]])
 
+# ---------------- PAYCHECK (light, navy + gold) ----------------
+PAY = dict(dur=16.2, colors=dict(bg='#F6F1E6', ink='#13264A', muted='#5E6B82', acc='#13264A', accInk='#FFFFFF', c2='#B8862F', hl='#E2B85C', hlInk='#13264A',
+                                 subBg='#E2B85C', subInk='#13264A', blob1='#EBDDBE', blob2='#D8E0EF', blur=0, blobOp=.85,
+                                 coLabel='#B8862F', coVal='#13264A', coBd='#E6DCC6', chipBg='rgba(19,38,74,.06)', chipBd='rgba(19,38,74,.25)', segBg='rgba(19,38,74,.12)'),
+  screens=[A + 'paycheck/d-paycheck.png', A + 'paycheck/d-plan.png', A + 'paycheck/d-home.png'], screens_t=[0, 6.3, 9.75],
+  hook=dict(l1='Broke before', l2='payday again?', sub='Try this every payday', out=1.85, fs=130),
+  laptop_in=[1.85, 2.55],
+  cam=[[0] + FULL, [2.6] + FULL, [3.2] + F(1690, 1150, 0, 1.4), [5.6] + F(1690, 1150, 0, 1.4), [6.0] + F(700, 600, 0, 1.3),
+       [6.45] + F(700, 600, 0, 1.3), [7.0] + F(1630, 880, 0, 1.45), [9.05] + F(1630, 880, 0, 1.45), [9.45] + F(700, 500, 0, 1.3),
+       [9.85] + F(700, 500, 0, 1.3), [10.4] + F(1164, 1010, 0, 1.95), [12.6] + F(1164, 1010, 0, 1.95),
+       [13.3, 0, 540, 974, .62], [16.2, 0, 540, 974, .64]],
+  ov=[], typing=[[7.35, 7.95, 2366, 921, 264, 72, '90.00', 28, 500, 'r', 14, 9.75]],
+  hl=[[3.4, 5.6, 610, 862, 2156, 58], [4.3, 5.6, 596, 1330, 2172, 86], [7.25, 8.0, 2346, 906, 300, 100], [8.0, 9.05, 2268, 412, 538, 276],
+      [10.6, 12.6, 624, 974, 234, 88]],
+  cursor=dict(vis=[5.75, 9.95], path=[[5.75, 900, 700], [6.2, 150, 495], [6.4, 155, 500], [7.2, 2500, 960], [9.3, 900, 600], [9.65, 160, 207], [9.95, 165, 212]]),
+  clicks=[[6.25, 150, 495], [7.25, 2500, 958], [9.7, 160, 207]],
+  captions=[[2.6, 5.6, 'STEP 1', 'Give every dollar', 'a job.'], [5.6, 9.05, 'STEP 2', 'Plan the', 'must-spends.'],
+            [9.05, 12.6, 'STEP 3', 'Split the rest', 'by days left.']],
+  callouts=[[4.4, 5.55, 'THIS PAYCHECK', 'Bills, plan, savings, buffer', 'what’s left is safe to spend', 62, None],
+            [8.1, 9.0, 'SAFE TO SPEND', '$225.00', 'updates as you type', 120, dict(type='money', to=225.0, t0=8.15, t1=8.85)],
+            [10.75, 12.55, 'YOUR DAILY AMOUNT', '$37.50 a day', '6 days to payday', 110, None]],
+  progress=[[2.6, 5.6], [5.6, 9.05], [9.05, 12.6]], shake=[0.0, 0.42],
+  end=dict(t=12.6, product='ADHD PAYCHECK PLANNER', l1='Know what’s', l2='safe to spend.', chips=['Pay once', 'Works offline', 'Free demo'], fs=120),
+  sfx=[['impact', 0.0, -3], ['pop', 0.42, -5], ['whoosh', 1.75, -6], ['pop', 3.4, -6], ['pop', 4.4, -5], ['whoosh', 5.5, -6], ['click', 6.25, 6],
+       ['click', 7.25, 6], ['typing', 7.35, 0], ['counter', 8.15, -4], ['pop', 8.87, -5], ['whoosh', 8.95, -6], ['click', 9.7, 6], ['pop', 10.6, -6],
+       ['chime', 10.75, -1], ['whoosh', 12.55, -6], ['pop', 13.6, -7], ['music', 0, -12]])
+
 if __name__ == '__main__':
-    R = {'budget': BUD, 'goal': GOAL}[sys.argv[1]]
+    R = {'budget': BUD, 'goal': GOAL, 'paycheck': PAY}[sys.argv[1]]
     fr = [float(x) for x in sys.argv[3].split(',')] if len(sys.argv) > 3 else None
     render(sys.argv[1], R, fr)
