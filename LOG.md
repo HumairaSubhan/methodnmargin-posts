@@ -89,9 +89,10 @@ Still open in December (new designs needed): Instagram 20 (Sun 12:00), 23; Pinte
 | 2026-12-11 18:00 | Pinterest (ADHD) | Debt | same | posts/2026-12-11-debt-end-date.jpg | #463533808 |
 | 2026-12-11 20:00 | Pinterest (ADHD) | Budget | "Give every dollar a job." · cream, 3 rows (job text left, real budget tile right) | posts/2026-12-11-budget-every-dollar-a-job.jpg | #463533822 |
 
-## 2026-12-11 — Reels (made, NOT scheduled yet: waiting for paid Metricool + TikTok/YouTube connection)
+## 2026-12-11 — Reels v2 (made, NOT scheduled yet: waiting for paid Metricool + TikTok/YouTube connection)
 | File | Product | Hook / format | Length |
 |---|---|---|---|
-| videos/2026-12-11-reel-pricing-underpricing.mp4 | Pricing | "Underpricing on Etsy?" · dark teal, 3 steps (true cost → tap Etsy fees → margin + price, break-even tag) · pan/zoom on real screens, gold highlight boxes, end card "Stop guessing. Price it right." | 20.2 s |
-| videos/2026-12-11-reel-debt-no-end.mp4 | Debt | "Debt with no end in sight?" · slate, 3 steps (list debts → Snowball/Avalanche → monthly budget) → "December 2028" reveal, end card "Get debt free. The ADHD way." | 21.8 s |
-Both: 1080×1920, 30 fps, H.264 veryfast, silent AAC track (no music/SFX — add trending audio in-app or via Metricool audioConfiguration). Renderer: tools/reels/reel.py.
+| videos/2026-12-11-reel-pricing-v2.mp4 | Pricing | "Underpricing on Etsy?" word-slam hook → laptop flies in → zoom: typing materials, true cost card $9.80 → cursor clicks Etsy, fees card → $20.95 count-up + ka-ching → break-even card → end "Stop guessing. Price it right." | 17.0 s |
+| videos/2026-12-11-reel-debt-v2.mp4 | Debt | "Debt with no end in sight?" → laptop → My debts card → click Payoff plan, click Snowball → type 1850 budget → click Home, months roll to "December 2028" + chime → end "Get debt free. The ADHD way." | 18.4 s |
+Sound: Epidemic Sound SFX via Higgsfield (whoosh, Apple mouse click, keyboard typing, UI pop, low boom, number counter, ka-ching / achievement chime) + "Musical, Loop, Beat, Funky, Intro, Logo 01" bed, music ducked under SFX, loudness -14 LUFS. Downloaded separately per video (license: one download = one track in one video; re-download for any new video).
+Renderer: tools/reels/reel2.py (laptop + camera + cursor/typing + callouts), mixer: tools/reels/mix.py. Needs pdn.epidemicsound.com allowed in Claude settings.
