@@ -170,3 +170,16 @@ Note: reel3 renderer drops the 3D perspective once the laptop lands (avoids GPU 
   - 13 Dec 19:00 Paycheck → 2026-12-13-reel-paycheck-v2.mp4 (#464204581 · #464204606)
   - 14 Dec 12:00 Pricing Offsite → 2026-12-14-reel-pricing-offsite-ads-v2.mp4 (#464204631 · #464204650)
   - 14 Dec 19:00 Debt real cost → 2026-12-14-reel-debt-real-cost-v2.mp4 (#464204682 · #464204706)
+
+## 2026-12-14 — images (Monday)
+| Date / time (Riyadh) | Network | Product | Hook / format | File | Metricool |
+|---|---|---|---|---|---|
+| 2026-12-14 09:00 | Pinterest (ADHD) | Paycheck | "Small amounts add up." · result card ($18,809 / put in $13,000 / growth ~$5,809) + Growth calculator inputs, tilted | posts/2026-12-14-paycheck-small-amounts.jpg | #465309274 |
+| 2026-12-14 10:00 | Instagram | Goal | "Swap “stop” goals for start goals." · 3 strike-through → start rows + goal header crop ("Started as Stop eating junk food") + red tag | posts/2026-12-14-goal-start-goals.jpg | #465309299 |
+| 2026-12-14 10:00 | Pinterest (ADHD) | Goal | same | posts/2026-12-14-goal-start-goals.jpg | #465309319 |
+| 2026-12-14 14:00 | Pinterest (ADHD) | Debt | "What is your debt costing you daily?" · formula card (Balance × APR ÷ 365, $5,000 @24% ≈ $3.29/day) + interest clock crop | posts/2026-12-14-debt-cost-per-day.jpg | #465309337 |
+| 2026-12-14 18:00 | Instagram | Budget | "Plan January before it starts." · wide Budget plan-ahead January 2027 crop + 3 step cards | posts/2026-12-14-budget-plan-january.jpg | #465309353 |
+| 2026-12-14 18:00 | Pinterest (ADHD) | Budget | same | posts/2026-12-14-budget-plan-january.jpg | #465309364 |
+| 2026-12-14 20:00 | Pinterest (SB Finance) | Pricing | "Selling wholesale? Check this first." · retail vs wholesale cards ($8.71 vs $0.67 kept) + true cost crop | posts/2026-12-14-pricing-wholesale.jpg | #465309375 |
+New screenshots: assets/goal/d-goal-detail.png (goal detail, start-goal rewrite line), assets/budget/d-budget-jan.png (plan January ahead). Capture scripts in /home/claude/work/shot4-6.py (not in repo).
+Note: old draft #456672508 (IG 14 Dec 10:00, Nov quick-log design) is still a draft in Metricool; drafts don't publish.
