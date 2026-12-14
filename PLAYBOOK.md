@@ -84,3 +84,9 @@ Use the Piano Beat loop (Epidemic 18544e4f-944e-41fc-82f0-f9c3ffbf39eb), kept LO
 - Instagram image slots: 5-slide carousels (bold hook with SWIPE sticker → one step per slide → product slide with "link in bio"). Pinterest copy of that slot = a 2:3 pin in one of the 3 looks.
 - Every slide/pin still carries etsy.com/shop/MethodNMargins.
 - Reels: no bass "impact" hit at the start or the end (owner hates it).
+
+## Reels v3 (owner, 14 Dec 2026) — REPLACES the 2-reels/day rule
+- ONE reel per day, 12:00 Riyadh (2 pm PKT), IG Reel + TikTok + YouTube Short + Pinterest video.
+- Format: high-quality animated explainer like "5 ADHD money habits" (tools/reels/explainer3.py): top progress bar, "// x of n" label + chip, kinetic headline words (Poppins Black + DM Serif italic accent), animated cards with REAL app sample numbers, alternating pastel backgrounds, navy hook + outro, no avatar.
+- Voiceover: owner makes it in ElevenLabs (male "Aeon – Calm Professional Narrator"). We write the script first, then time the animation to his file.
+- Sound: voice on top; SFX -16 dB extra, music -34 dB and ducked (tools/reels/mix6.py). No bass impacts.
