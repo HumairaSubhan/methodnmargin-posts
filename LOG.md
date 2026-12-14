@@ -210,3 +210,13 @@ Replaced all 15 Dec image posts (not yet published) with style v2:
 - Instagram posts are now 5-slide carousels (hook → 3 steps → product + link in bio, shop bar on every slide): debt BNPL #467858588, paycheck weekly reset #467858679.
 Code: tools/lib2.py, tools/batch_2026-12-15-v2-pins.py, tools/batch_2026-12-15-v2-ig.py. Fonts in tools/fonts (DM Serif Display, Caveat, Poppins SemiBold/ExtraBold/Black).
 Owner also said: hates the start/end bass "brrr" (impact) in reels → replace on next reel work.
+
+## 14 Dec 2026 — Tuesday schedule change (owner: "1,2,4 pinterest, 3,5 insta", chose "Pins + both carousels")
+- Pinterest 15 Dec: pricing 09:00, debt 10:00, budget 14:00 (style v2 pins).
+- Instagram 15 Dec: debt carousel 10:00 (#467858588), paycheck 4:5 image 18:00 (#467879328, was the paycheck Pinterest pin), goal 4:5 image 20:00 (#467879357, was the goal Pinterest pin).
+- Paycheck carousel moved to Wed 16 Dec 10:00 Riyadh (#467879394).
+
+## Draft: "5 ADHD money habits" explainer reel (owner's reference reel, no avatar)
+- videos/draft-5-habits-explainer-v1.mp4 (53 s, no voiceover yet, NOT scheduled). Renderer tools/reels/explainer.py, mixer tools/reels/mix4.py.
+- SFX set v3 (premium, no bass impact): airy whoosh 073cf199, bubble 7cce069c, soft clean swoosh f8576ec3, card slide 5d709714, glass pop 9da883ac, wood chime fa5cf124, counter ce247531, fast tick c01d3778, kaching 6caad476, click 0c969b78, soft confirm ca606dde, music Piano Beat 18544e4f (low).
+- Waiting for owner's voiceover; then retime words/cards to the VO.
