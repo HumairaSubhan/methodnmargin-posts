@@ -77,3 +77,10 @@ Sample: Vanilla Soy Candle, true cost $9.80, recommended $20.95, 40% target, bre
 
 ## Reel music (owner, 11 Dec 2026)
 Use the Piano Beat loop (Epidemic 18544e4f-944e-41fc-82f0-f9c3ffbf39eb), kept LOW (-21 dB in mix3.py). The jazz loop was rejected as "too weird". Re-download every track for every new video.
+
+
+## Style v2 (owner, 14 Dec 2026) — use from now on
+- Pinterest-only pins: 1000x1500, rotate the 3 looks (poster / polaroid / editorial) from the owner's Etsy listing images. tools/lib2.py.
+- Instagram image slots: 5-slide carousels (bold hook with SWIPE sticker → one step per slide → product slide with "link in bio"). Pinterest copy of that slot = a 2:3 pin in one of the 3 looks.
+- Every slide/pin still carries etsy.com/shop/MethodNMargins.
+- Reels: no bass "impact" hit at the start or the end (owner hates it).

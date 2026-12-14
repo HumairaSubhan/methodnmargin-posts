@@ -202,3 +202,11 @@ New assets: pricing/d-calculator-waste10.png (10% wastage: true cost $10.89, pri
 | 12:00 | Goal | "Goal feels too big?" Make it smaller: 5 → 3 days a week, keep 2-minute version, result "0 of 3 this week" | videos/2026-12-15-reel-goal-make-it-smaller.mp4 | #467747744 · #467747807 |
 | 19:00 | Budget | "Spent it? Log it." I spent… → type 12.50 → Eating out → safe to spend $28.48 → $15.98 | videos/2026-12-15-reel-budget-i-spent.mp4 | #467747878 · #467747913 |
 Screens (real sample data, captured 14 Dec): assets/goal/g1-g4*.png, assets/budget/b1-b4*.png. Configs GL2/BD2 in tools/reels/reel3.py (typing overlay now takes an optional background colour). Mixed with mix3.py (Piano Beat, low).
+
+## 14 Dec 2026 — Style v2 (owner: "make the pinterest ones like these" + "insta is a bit boring")
+Replaced all 15 Dec image posts (not yet published) with style v2:
+- Pinterest pins now 1000x1500 (2:3) in 3 looks from the owner's Etsy listing images: POSTER (heavy sans + black box line + sticker + chips), POLAROID (serif headline, tilted white-border screenshot, round badge, handwritten note), EDITORIAL (big serif, swoosh, browser frame bleeding off, big circle sticker).
+  09:00 pricing poster (mustard) #467858531 · 10:00 debt poster (teal) #467858622 · 14:00 budget polaroid (sage) #467858646 · 18:00 paycheck polaroid (sand) #467858715 · 20:00 goal editorial (cream) #467858738
+- Instagram posts are now 5-slide carousels (hook → 3 steps → product + link in bio, shop bar on every slide): debt BNPL #467858588, paycheck weekly reset #467858679.
+Code: tools/lib2.py, tools/batch_2026-12-15-v2-pins.py, tools/batch_2026-12-15-v2-ig.py. Fonts in tools/fonts (DM Serif Display, Caveat, Poppins SemiBold/ExtraBold/Black).
+Owner also said: hates the start/end bass "brrr" (impact) in reels → replace on next reel work.
