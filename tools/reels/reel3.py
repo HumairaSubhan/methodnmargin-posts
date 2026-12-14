@@ -24,7 +24,7 @@ def build(R):
     c = R['colors']
     imgs = ''.join(f'<img class="scr" src="file://{p}" style="position:absolute;left:0;top:0;width:2880px">' for p in R['screens'])
     hls = ''.join(f'<div class="hl" data-a="{J(h)}"></div>' for h in R.get('hl', []))
-    typ = ''.join(f'<div class="typ" data-a="{J(t)}" style="left:{t[2]}px;top:{t[3]}px;width:{t[4]}px;height:{t[5]}px;font-size:{t[7]}px;font-weight:{t[8]};justify-content:{"flex-end" if t[9]=="r" else "flex-start"};padding:0 {t[10]}px"><span class="tt"></span><span class="caret"></span></div>' for t in R.get('typing', []))
+    typ = ''.join(f'<div class="typ" data-a="{J(t)}" style="left:{t[2]}px;top:{t[3]}px;width:{t[4]}px;height:{t[5]}px;font-size:{t[7]}px;font-weight:{t[8]};justify-content:{"flex-end" if t[9]=="r" else "flex-start"};padding:0 {t[10]}px;background:{t[12] if len(t)>12 else '#fff'}"><span class="tt"></span><span class="caret"></span></div>' for t in R.get('typing', []))
     ovs = ''.join(f'<div class="ov" data-a="{J(o[:2]+o[6:7])}" style="left:{o[3]}px;top:{o[4]}px;width:{o[5]}px">' + (f'<img src="file://{o[2]}" style="width:100%;display:block;border-radius:40px;box-shadow:0 60px 120px -20px rgba(0,0,0,.55)">' if not o[2].startswith('<') else o[2]) + '</div>' for o in R.get('ov', []))
     caps = ''.join(f'<div class="cap" data-a="{J(x[:2])}"><div class="pill">{x[2]}</div><div class="c1">{x[3]}</div><div class="c2">{x[4]}</div></div>' for x in R['captions'])
     cos = ''.join(f'<div class="co" data-a="{J(x)}"><div class="col">{x[2]}</div><div class="cov" style="font-size:{x[5]}px">{x[3]}</div>' + (f'<div class="cos">{x[4]}</div>' if x[4] else '') + '</div>' for x in R['callouts'])
@@ -302,8 +302,59 @@ DB2 = dict(dur=18.2, colors=dict(bg='#EEF1F5', ink='#27344F', muted='#5E6B82', a
   sfx=[['impact', 0.0, -3], ['pop', 0.42, -5], ['whoosh', 1.75, -6], ['typing', 3.7, 0], ['pop', 4.4, -6], ['whoosh', 5.1, -6], ['click', 6.05, 6],
        ['whoosh', 8.1, -6], ['counter', 8.75, -4], ['impact', 9.62, -10], ['whoosh', 11.9, -6], ['pop', 12.55, -5], ['chime', 12.6, -1],
        ['whoosh', 14.75, -6], ['pop', 15.8, -7], ['music', 0, -12]])
+B2=A+'budget/'
+
+# ---------------- GOAL 2: make it smaller (light) ----------------
+G=A+'goal/'
+GL2 = dict(dur=16.8, colors=GOAL['colors'],
+  screens=[G + 'g1-detail.png', G + 'g2-dialog.png', G + 'g3-dialog3.png', G + 'g4-after.png'], screens_t=[0, 4.6, 6.35, 11.4],
+  hook=dict(l1='Goal feels', l2='too big?', sub='Don’t quit. Shrink it.', out=1.85, fs=138),
+  laptop_in=[1.85, 2.55],
+  cam=[[0] + FULL, [2.6] + FULL, [3.2] + F(1450, 480, 0, 1.75), [4.3] + F(1450, 480, 0, 1.75), [5.0] + F(1440, 900, 0, 1.75),
+       [10.9] + F(1440, 900, 0, 1.75), [11.6] + F(1450, 480, 0, 1.75), [13.8] + F(1450, 480, 0, 1.75),
+       [14.5, 0, 540, 974, .62], [16.8, 0, 540, 974, .64]],
+  ov=[], typing=[],
+  hl=[[3.3, 4.45, 990, 284, 610, 68], [6.5, 8.3, 852, 744, 752, 124], [8.7, 10.9, 852, 976, 1176, 120], [11.75, 13.8, 990, 284, 610, 68]],
+  cursor=dict(vis=[3.9, 11.6], path=[[3.9, 1300, 900], [4.45, 1756, 644], [4.6, 1760, 648], [5.6, 1500, 1100], [6.2, 1124, 806], [6.35, 1128, 810],
+                                     [10.5, 1400, 1250], [11.15, 1842, 1196], [11.6, 1846, 1200]]),
+  clicks=[[4.5, 1756, 644], [6.25, 1124, 806], [11.2, 1842, 1196]],
+  captions=[[2.6, 5.4, 'STEP 1', 'Open the goal.', 'Make it smaller.'], [5.4, 8.4, 'STEP 2', 'Fewer days', 'a week.'],
+            [8.4, 11.0, 'STEP 3', 'Keep a 2-minute', 'version.'], [11.0, 13.8, 'RESULT', 'Same goal.', 'Easier to keep.']],
+  callouts=[[3.4, 4.4, 'RIGHT NOW', '5 days a week', 'feels like too much', 110, None],
+            [6.75, 8.3, 'SMALL AND STEADY', '3 days a week', 'beats big and stopped', 110, None],
+            [9.0, 10.85, 'LOW-ENERGY DAY?', 'Eat one piece of fruit', 'log it as a 2-minute day', 76, None],
+            [11.85, 13.75, 'SAME GOAL', '0 of 3 this week', 'your past progress stays', 104, None]],
+  progress=[[2.6, 5.4], [5.4, 8.4], [8.4, 11.0], [11.0, 13.8]], shake=[0.0, 0.42],
+  end=dict(t=13.8, product='ADHD GOAL PLANNER 2027', l1='Small and steady.', l2='Still progress.', chips=['No streaks', 'Works offline', 'Free demo'], fs=112),
+  sfx=[['impact', 0.0, -3], ['pop', 0.42, -4], ['pop', 0.95, -8], ['whoosh', 1.75, -6], ['pop', 3.4, -6], ['click', 4.5, 6], ['whoosh', 4.65, -9],
+       ['click', 6.25, 6], ['pop', 6.75, -5], ['whoosh', 8.3, -6], ['pop', 9.0, -6], ['whoosh', 10.9, -6], ['click', 11.2, 6], ['chime', 11.45, -1],
+       ['pop', 11.85, -6], ['whoosh', 13.75, -6], ['impact', 13.95, -8], ['pop', 14.8, -7], ['music', 0, -12]])
+
+# ---------------- BUDGET 2: quick log "I spent..." (light) ----------------
+BD2 = dict(dur=16.4, colors=BUD['colors'],
+  screens=[B2 + 'b1-today.png', B2 + 'b2-dialog.png', B2 + 'b3-filled.png', B2 + 'b4-after.png'], screens_t=[0, 4.6, 8.1, 10.4],
+  hook=dict(l1='Spent it?', l2='Log it.', sub='Before you forget', out=1.85, fs=150),
+  laptop_in=[1.85, 2.55],
+  cam=[[0] + FULL, [2.6] + FULL, [3.2] + F(1300, 560, 0, 1.6), [4.3] + F(1300, 560, 0, 1.6), [5.0] + F(1440, 860, 0, 1.75),
+       [10.2] + F(1440, 860, 0, 1.75), [10.8] + F(1300, 560, 0, 1.6), [13.4] + F(1300, 560, 0, 1.6),
+       [14.1, 0, 540, 974, .62], [16.4, 0, 540, 974, .64]],
+  ov=[], typing=[[5.55, 6.15, 990, 598, 920, 84, '12.50', 46, 600, 'l', 4, 8.15, '#F0E9D3']],
+  hl=[[3.3, 4.4, 596, 386, 1416, 162], [5.4, 7.55, 930, 572, 1020, 139], [8.25, 10.1, 930, 770, 1020, 112], [10.95, 13.4, 596, 386, 1416, 162]],
+  cursor=dict(vis=[3.9, 10.6], path=[[3.9, 1200, 1000], [4.4, 705, 714], [4.6, 709, 718], [7.2, 1500, 1100], [7.9, 1440, 826], [8.1, 1444, 830],
+                                     [9.6, 1600, 1200], [10.2, 1867, 1337], [10.6, 1871, 1341]]),
+  clicks=[[4.45, 705, 714], [7.95, 1440, 826], [10.25, 1867, 1337]],
+  captions=[[2.6, 5.0, 'STEP 1', 'Tap', '“I spent…”'], [5.0, 7.6, 'STEP 2', 'Type', 'how much.'], [7.6, 10.0, 'STEP 3', 'Pick the', 'envelope.'],
+            [10.0, 13.4, 'RESULT', 'Your number', 'updates.']],
+  callouts=[[3.4, 4.35, 'SAFE TO SPEND TODAY', '$28.48', None, 120, None],
+            [8.4, 9.95, 'ENVELOPE', 'Eating out', 'add a note if you want', 110, None],
+            [11.0, 13.35, 'SAFE TO SPEND TODAY', '$15.98', 'Eating out updates too', 120, dict(type='money', **{'from': 28.48}, to=15.98, t0=11.05, t1=11.85)]],
+  progress=[[2.6, 5.0], [5.0, 7.6], [7.6, 10.0], [10.0, 13.4]], shake=[0.0, 0.42],
+  end=dict(t=13.4, product='ADHD BUDGET PLANNER', l1='Log it once.', l2='Know where you are.', chips=['Pay once', 'No subscription', 'Works offline'], fs=106),
+  sfx=[['impact', 0.0, -3], ['pop', 0.42, -4], ['whoosh', 1.75, -6], ['pop', 3.4, -6], ['click', 4.45, 6], ['whoosh', 4.65, -9], ['typing', 5.55, 0],
+       ['whoosh', 7.5, -6], ['click', 7.95, 6], ['pop', 8.4, -5], ['whoosh', 9.95, -6], ['click', 10.25, 6], ['counter', 11.05, -4], ['chime', 11.9, -1],
+       ['whoosh', 13.35, -6], ['impact', 13.55, -8], ['pop', 14.4, -7], ['music', 0, -12]])
 
 if __name__ == '__main__':
-    R = {'budget': BUD, 'goal': GOAL, 'paycheck': PAY, 'pricing2': PR2, 'debt2': DB2}[sys.argv[1]]
+    R = {'budget': BUD, 'goal': GOAL, 'paycheck': PAY, 'pricing2': PR2, 'debt2': DB2, 'goal2': GL2, 'budget2': BD2}[sys.argv[1]]
     fr = [float(x) for x in sys.argv[3].split(',')] if len(sys.argv) > 3 else None
     render(sys.argv[1], R, fr)
