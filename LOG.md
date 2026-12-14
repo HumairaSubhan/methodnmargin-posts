@@ -183,3 +183,15 @@ Note: reel3 renderer drops the 3D perspective once the laptop lands (avoids GPU 
 | 2026-12-14 20:00 | Pinterest (SB Finance) | Pricing | "Selling wholesale? Check this first." · retail vs wholesale cards ($8.71 vs $0.67 kept) + true cost crop | posts/2026-12-14-pricing-wholesale.jpg | #465309375 |
 New screenshots: assets/goal/d-goal-detail.png (goal detail, start-goal rewrite line), assets/budget/d-budget-jan.png (plan January ahead). Capture scripts in /home/claude/work/shot4-6.py (not in repo).
 Note: old draft #456672508 (IG 14 Dec 10:00, Nov quick-log design) is still a draft in Metricool; drafts don't publish.
+
+## 2026-12-15 — images (Tuesday)
+| Date / time (Riyadh) | Network | Product | Hook / format | File | Metricool |
+|---|---|---|---|---|---|
+| 2026-12-15 09:00 | Pinterest (SB Finance) | Pricing | "Some never sell. Price them in." · wastage-10% crop (true cost $10.89) + dark price strip $20.95 → $22.95 | posts/2026-12-15-pricing-wastage.jpg | #467736411 |
+| 2026-12-15 10:00 | Instagram | Debt | "Buy now, pay later is still debt." · 3 tips left + tilted Laptop BNPL card right | posts/2026-12-15-debt-bnpl.jpg | #467736456 |
+| 2026-12-15 10:00 | Pinterest (ADHD) | Debt | same | posts/2026-12-15-debt-bnpl.jpg | #467736478 |
+| 2026-12-15 14:00 | Pinterest (ADHD) | Budget | "Envelope empty mid-month?" · big "everyday money is used up" window + tag | posts/2026-12-15-budget-envelope-empty.jpg | #467736505 |
+| 2026-12-15 18:00 | Instagram | Paycheck | "A 5-minute money reset." · Weekly reset window left + steps 2-5 right | posts/2026-12-15-paycheck-weekly-reset.jpg | #467736537 |
+| 2026-12-15 18:00 | Pinterest (ADHD) | Paycheck | same | posts/2026-12-15-paycheck-weekly-reset.jpg | #467736553 |
+| 2026-12-15 20:00 | Pinterest (ADHD) | Goal | "Goals fading? Review them weekly." · 3 question cards + past reviews crop | posts/2026-12-15-goal-weekly-review.jpg | #467736573 |
+New assets: pricing/d-calculator-waste10.png (10% wastage: true cost $10.89, price $22.95), goal/d-review.png.
