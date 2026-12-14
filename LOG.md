@@ -220,3 +220,4 @@ Owner also said: hates the start/end bass "brrr" (impact) in reels → replace o
 - videos/draft-5-habits-explainer-v1.mp4 (53 s, no voiceover yet, NOT scheduled). Renderer tools/reels/explainer.py, mixer tools/reels/mix4.py.
 - SFX set v3 (premium, no bass impact): airy whoosh 073cf199, bubble 7cce069c, soft clean swoosh f8576ec3, card slide 5d709714, glass pop 9da883ac, wood chime fa5cf124, counter ce247531, fast tick c01d3778, kaching 6caad476, click 0c969b78, soft confirm ca606dde, music Piano Beat 18544e4f (low).
 - Waiting for owner's voiceover; then retime words/cards to the VO.
+- v2 (14 Dec 20:30 PKT): owner's ElevenLabs voiceover (videos/vo-5-habits.mp3, 44.2 s) added; animation retimed to the voice (tools/reels/explainer2.py, 45.6 s); SFX -13 dB extra and music -31 dB + ducked under voice (tools/reels/mix5.py) — owner: "sfx and song bilkul light". Dropped the h2/h3 handwritten notes (not in VO; h3 one repeated "$160 stays put").
