@@ -195,3 +195,10 @@ Note: old draft #456672508 (IG 14 Dec 10:00, Nov quick-log design) is still a dr
 | 2026-12-15 18:00 | Pinterest (ADHD) | Paycheck | same | posts/2026-12-15-paycheck-weekly-reset.jpg | #467736553 |
 | 2026-12-15 20:00 | Pinterest (ADHD) | Goal | "Goals fading? Review them weekly." · 3 question cards + past reviews crop | posts/2026-12-15-goal-weekly-review.jpg | #467736573 |
 New assets: pricing/d-calculator-waste10.png (10% wastage: true cost $10.89, price $22.95), goal/d-review.png.
+
+## 2026-12-15 — reels (Tuesday)
+| Riyadh | Product | Story | File | Metricool (IG/TT/YT · Pin) |
+|---|---|---|---|---|
+| 12:00 | Goal | "Goal feels too big?" Make it smaller: 5 → 3 days a week, keep 2-minute version, result "0 of 3 this week" | videos/2026-12-15-reel-goal-make-it-smaller.mp4 | #467747744 · #467747807 |
+| 19:00 | Budget | "Spent it? Log it." I spent… → type 12.50 → Eating out → safe to spend $28.48 → $15.98 | videos/2026-12-15-reel-budget-i-spent.mp4 | #467747878 · #467747913 |
+Screens (real sample data, captured 14 Dec): assets/goal/g1-g4*.png, assets/budget/b1-b4*.png. Configs GL2/BD2 in tools/reels/reel3.py (typing overlay now takes an optional background colour). Mixed with mix3.py (Piano Beat, low).
