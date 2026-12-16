@@ -244,3 +244,15 @@ Wednesday 16 Dec: only the paycheck carousel posted; the 16 Dec pins + budget ca
 | 2026-12-16 20:30 | Goal "New year goals fade fast: 4 fixes" (35.6 s) | videos/2026-12-16-reel-goal-4-fixes.mp4 | #471472136 · #471472174 |
 | 2026-12-17 12:00 | Pricing "5 costs Etsy sellers forget" (41 s, candle: $9.80 true cost, $20.95, fees $2.44, keep $8.71) | videos/2026-12-17-reel-pricing-5-costs.mp4 | #471476175 · #471476206 |
 Renderers tools/reels/goalfix.py, price5.py; mixer mix8.py. SFX re-downloaded per video (same 8 ids as snowball). Snowball vs Avalanche reel still unscheduled.
+
+## 2026-12-18 — Friday (single images + Snowball reel)
+| Riyadh | Network | Product | Hook | File | Metricool |
+|---|---|---|---|---|---|
+| 09:00 | Pinterest (ADHD) | Paycheck | "Where does it all go?" cash flow | posts/2026-12-18-pin-paycheck-cash-flow.jpg | #471487273 |
+| 10:00 | Instagram | Budget | "$11.99 a month = $143.88 a year." | posts/2026-12-18-ig-budget-subscriptions.jpg | #471487311 |
+| 10:00 | Pinterest (ADHD) | Budget | same | posts/2026-12-18-pin-budget-subscriptions.jpg | #471487337 |
+| 12:00 | IG Reel + TT + YT · Pinterest | Debt reel | Snowball vs Avalanche | videos/2026-12-18-reel-snowball-vs-avalanche.mp4 | #471482434 · #471482463 |
+| 14:00 | Pinterest (ADHD) | Debt | "Got a bonus? Split it first." windfall splitter | posts/2026-12-18-pin-debt-windfall.jpg | #471487365 |
+| 18:00 | Instagram | Goal | "Pay yourself first." | posts/2026-12-18-ig-goal-pay-yourself-first.jpg | #471487388 |
+| 18:00 | Pinterest (ADHD) | Goal | same | posts/2026-12-18-pin-goal-pay-yourself-first.jpg | #471487416 |
+| 20:00 | Pinterest (SB Finance) | Pricing | "Margin isn't markup." | posts/2026-12-18-pin-pricing-margin-vs-markup.jpg | #471487447 |
