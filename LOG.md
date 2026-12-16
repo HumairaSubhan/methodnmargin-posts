@@ -237,3 +237,10 @@ Owner also said: hates the start/end bass "brrr" (impact) in reels → replace o
 | 18:00 | Pinterest (ADHD) | Budget | same (pin size) | posts/2026-12-17-pin-budget-yearly-bills.jpg | #471401757 |
 | 20:00 | Pinterest (SB Finance) | Pricing | "Test a price first." six-price table | posts/2026-12-16-pin-pricing-test-price.jpg | #471401807 |
 Wednesday 16 Dec: only the paycheck carousel posted; the 16 Dec pins + budget carousel + Snowball reel were never scheduled (owner didn't confirm). Snowball reel still unscheduled.
+
+## Explainer reels (owner VO, Aeon) — 16/17 Dec
+| Riyadh | Reel | File | Metricool (IG/TT/YT · Pin) |
+|---|---|---|---|
+| 2026-12-16 20:30 | Goal "New year goals fade fast: 4 fixes" (35.6 s) | videos/2026-12-16-reel-goal-4-fixes.mp4 | #471472136 · #471472174 |
+| 2026-12-17 12:00 | Pricing "5 costs Etsy sellers forget" (41 s, candle: $9.80 true cost, $20.95, fees $2.44, keep $8.71) | videos/2026-12-17-reel-pricing-5-costs.mp4 | see below |
+Renderers tools/reels/goalfix.py, price5.py; mixer mix8.py. SFX re-downloaded per video (same 8 ids as snowball). Snowball vs Avalanche reel still unscheduled.
