@@ -242,5 +242,5 @@ Wednesday 16 Dec: only the paycheck carousel posted; the 16 Dec pins + budget ca
 | Riyadh | Reel | File | Metricool (IG/TT/YT · Pin) |
 |---|---|---|---|
 | 2026-12-16 20:30 | Goal "New year goals fade fast: 4 fixes" (35.6 s) | videos/2026-12-16-reel-goal-4-fixes.mp4 | #471472136 · #471472174 |
-| 2026-12-17 12:00 | Pricing "5 costs Etsy sellers forget" (41 s, candle: $9.80 true cost, $20.95, fees $2.44, keep $8.71) | videos/2026-12-17-reel-pricing-5-costs.mp4 | see below |
+| 2026-12-17 12:00 | Pricing "5 costs Etsy sellers forget" (41 s, candle: $9.80 true cost, $20.95, fees $2.44, keep $8.71) | videos/2026-12-17-reel-pricing-5-costs.mp4 | #471476175 · #471476206 |
 Renderers tools/reels/goalfix.py, price5.py; mixer mix8.py. SFX re-downloaded per video (same 8 ids as snowball). Snowball vs Avalanche reel still unscheduled.
