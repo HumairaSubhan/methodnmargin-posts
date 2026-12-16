@@ -225,3 +225,15 @@ Owner also said: hates the start/end bass "brrr" (impact) in reels → replace o
 - 14 Dec 20:45 PKT: owner: only one reel a day from now on, explainer style. Tuesday 15 Dec 12:00 Riyadh reel slot now = 5-habits explainer (#467928514 IG/TT/YT, #467928535 Pinterest, budget listing). The 19:00 Budget "I spent" reel set to DRAFT (#467928556, #467928583) so it will not publish. Goal "make it smaller" reel replaced. Images for 15 Dec unchanged.
 - Next reel planned: "Snowball vs Avalanche" with Debt Tracker sample data (8 debts; both debt-free Dec 2028; interest avalanche $3,155 vs snowball $3,271 = $116; after 3 months snowball cleared 3 debts, avalanche 1; minimums only Oct 2039, $14,939 interest). Numbers from simulate() in the app (work/dsim.py).
 - 14 Dec 21:15 PKT: "Snowball vs Avalanche" explainer v1 built on owner's Aeon VO (videos/vo-snowball-vs-avalanche.mp3, 36.9 s) -> videos/draft-snowball-vs-avalanche-v1.mp4 (38.4 s). Renderer tools/reels/snowball.py (imports explainer2 CSS/JS), mixer tools/reels/mix7.py. SFX re-downloaded for this video (full Epidemic ids): airy 073cf199-3d1b-4a67-9128-a5abd13870ff, bubble 7cce069c-4a3a-4746-b5c8-94a653fab587, swoosh f8576ec3-e1ec-4d36-992e-06f8e5574837, slide 5d709714-31d8-4f75-84ea-485897ee7893, pop 9da883ac-6b03-4df0-b8e6-cd85c7c926a5, chime fa5cf124-455f-48af-a76f-74672dcf88f8, confirm ca606dde-a0ba-4749-beb3-40e412003ce6, music 18544e4f-944e-41fc-82f0-f9c3ffbf39eb. Not scheduled yet.
+
+## 2026-12-17 — images (Thursday) — single images only (owner: "picture, not carousels")
+| Riyadh | Network | Product | Hook | File | Metricool |
+|---|---|---|---|---|---|
+| 09:00 | Pinterest (ADHD) | Paycheck | "Will it last till payday?" poster, spend path | posts/2026-12-16-pin-paycheck-lowest-point.jpg | #471401501 |
+| 10:00 | Instagram | Debt | "$15 a week still counts." What if lab snowflakes | posts/2026-12-17-ig-debt-snowflakes.jpg | #471401548 |
+| 10:00 | Pinterest (ADHD) | Debt | same (pin size) | posts/2026-12-17-pin-debt-snowflakes.jpg | #471401588 |
+| 14:00 | Pinterest (ADHD) | Goal | "Decide once. Use if-then." polaroid | posts/2026-12-16-pin-goal-if-then.jpg | #471401658 |
+| 18:00 | Instagram | Budget | "Yearly bills aren't surprises." sinking fund card | posts/2026-12-17-ig-budget-yearly-bills.jpg | #471401696 |
+| 18:00 | Pinterest (ADHD) | Budget | same (pin size) | posts/2026-12-17-pin-budget-yearly-bills.jpg | #471401757 |
+| 20:00 | Pinterest (SB Finance) | Pricing | "Test a price first." six-price table | posts/2026-12-16-pin-pricing-test-price.jpg | #471401807 |
+Wednesday 16 Dec: only the paycheck carousel posted; the 16 Dec pins + budget carousel + Snowball reel were never scheduled (owner didn't confirm). Snowball reel still unscheduled.
