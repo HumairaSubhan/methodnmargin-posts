@@ -268,3 +268,27 @@ Renderers tools/reels/goalfix.py, price5.py; mixer mix8.py. SFX re-downloaded pe
 | 18:00 | Pinterest (ADHD) | Goal | same | posts/2026-12-19-pin-goal-reward-ladder.jpg | #475427557 |
 | 20:00 | Pinterest (SB Finance) | Pricing | "Pick your margin. Then your price." | posts/2026-12-19-pin-pricing-margin-first.jpg | #475427571 |
 No reel scheduled for Saturday yet.
+
+## 2026-12-23 — Wednesday (nothing posted 20–22 Dec; reel is text-only, no voiceover)
+| Riyadh | Network | Product | Hook | File | Metricool |
+|---|---|---|---|---|---|
+| 12:00 | IG Reel + TT + YT · Pinterest | Paycheck reel | "Paid before the holidays?" | videos/reel-paycheck-paid-before-holidays.mp4 | #481915856 · #481915872 |
+| 13:00 | Pinterest (ADHD) | Paycheck | "Jot it now. Sort it later." | posts/2026-12-23-pin-paycheck-quick-notes.jpg | #481915898 |
+| 14:00 | Pinterest (ADHD) | Debt | "6 ways to pay off debt" | posts/2026-12-23-pin-debt-6-methods.jpg | #481915915 |
+| 16:00 | Instagram | Budget | "Overspent in December?" | posts/2026-12-23-ig-budget-overspent-december.jpg | #481915931 |
+| 16:00 | Pinterest (ADHD) | Budget | same | posts/2026-12-23-pin-budget-overspent-december.jpg | #481915952 |
+| 18:00 | Instagram | Goal | "Too many goals? Go tiny." | posts/2026-12-23-ig-goal-go-tiny.jpg | #481915971 |
+| 18:00 | Pinterest (ADHD) | Goal | same | posts/2026-12-23-pin-goal-go-tiny.jpg | #481915986 |
+| 20:00 | Pinterest (SB Finance) | Pricing | "How many sales pay your bills?" | posts/2026-12-23-pin-pricing-units-to-cover.jpg | #481916000 |
+
+## 2026-12-24 — Thursday (reel is text-only, no voiceover)
+| Riyadh | Network | Product | Hook | File | Metricool |
+|---|---|---|---|---|---|
+| 09:00 | Pinterest (ADHD) | Goal | "Forgot to log? Fix it later." | posts/2026-12-24-pin-goal-fix-a-day.jpg | #481916702 |
+| 10:00 | Instagram | Paycheck | "Can I afford it? Check first." | posts/2026-12-24-ig-paycheck-can-i-afford.jpg | #481916721 |
+| 10:00 | Pinterest (ADHD) | Paycheck | same | posts/2026-12-24-pin-paycheck-can-i-afford.jpg | #481916745 |
+| 12:00 | IG Reel + TT + YT · Pinterest (SB) | Pricing reel | "Running a January sale? Know your floor" | videos/reel-pricing-january-sale-floor.mp4 | #481916778 · #481916803 |
+| 14:00 | Pinterest (ADHD) | Debt | "That $120 buy? See the real cost." | posts/2026-12-24-pin-debt-real-cost.jpg | #481916825 |
+| 18:00 | Instagram | Budget | "Plans changed? Move the money." | posts/2026-12-24-ig-budget-move-money.jpg | #481916850 |
+| 18:00 | Pinterest (ADHD) | Budget | same | posts/2026-12-24-pin-budget-move-money.jpg | #481916873 |
+| 20:00 | Pinterest (SB Finance) | Pricing | "Where did that price come from?" | posts/2026-12-24-pin-pricing-how-we-got-here.jpg | #481916893 |
