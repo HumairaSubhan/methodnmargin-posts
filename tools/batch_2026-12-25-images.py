@@ -107,24 +107,36 @@ P['pin-debt-next-one']=polar(1000,1500,**D,l1='Too many debts?',l2='Do the next 
   sub='The home screen shows what to do right now, with how long each step takes.',img=A+'debt/s-next.png',crop=NXT,pw=880,py=640,
   badge=circle(790,560,190,'#2F7D74','#fff','START','here','',rot=12,bigfs=64),note='tick one off. then the next.',label='ADHD DEBT PAYOFF TRACKER · SHOP',hfs=112,bary=1372,subfs=30)
 
-# 6 REVIEW — IG + Pinterest
-REVIEW='A-MAZE-ING. Very well done. Even got a message to make sure I understood how to use it. Will be getting the budget software as well. GREAT product!!'
-STAR='<svg width="{s}" height="{s}" viewBox="0 0 24 24"><path fill="#E9B949" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>'
-def review(W,H,top,qfs,shy,shw,bary,label):
-    stars=''.join(STAR.format(s=64) for _ in range(5))
-    return page(f'''{brand_lines('#F4EBD9','#E9B949')}
-<div class="a" style="left:0;right:0;top:{top}px;text-align:center;z-index:6">
- <div style="font-size:20px;font-weight:800;letter-spacing:.24em;color:#E9B949">OUR FIRST REVIEW</div>
- <div style="display:flex;justify-content:center;gap:8px;margin-top:16px">{stars}</div></div>
-<div class="a" style="left:70px;right:70px;top:{top+130}px;z-index:6;color:#F4EBD9;text-align:center">
- <div style="font-family:D;font-size:150px;line-height:.6;color:#E9B949;height:60px">“</div>
- <div style="font-family:D;font-size:{qfs}px;line-height:1.18">{REVIEW}</div>
- <div style="font-size:26px;font-weight:700;margin-top:26px;opacity:.85">Bram · 23 Dec 2026 · bought the ADHD Debt Payoff Tracker</div></div>
-{browser(A+'debt/e-hero.png',round((W-shw)/2),shy,shw,*HERO,rot=-1.5)}
-<div class="a" style="left:0;right:0;top:{shy+42+ph(HERO,shw)+50}px;text-align:center;font-family:H;font-weight:700;font-size:50px;color:#F4EBD9;z-index:6;transform:rotate(-1.5deg)">thank you, Bram!</div>
-{shopbar(bary,'#F4EBD9','#1F3B3A',label,fs=28)}''',W,H,'#1F3B3A')
-P['pin-debt-first-review']=review(1000,1500,140,52,800,840,1372,'ADHD DEBT PAYOFF TRACKER · SHOP')
-IG['ig-debt-first-review']=review(1080,1350,118,46,700,800,1236,'ADHD DEBT PAYOFF TRACKER · LINK IN BIO')
+# 6 REVIEW — IG + Pinterest (v2: real Etsy review screenshot, customer photo replaced by an initial, 2 highlights)
+import random
+def confetti(W,H,seed,zones):
+    r=random.Random(seed); out=''
+    cols=['#E9B949','#2F7D74','#E8735A','#6B4FD8','#1A2438']
+    for (x0,y0,x1,y1,n) in zones:
+        for _ in range(n):
+            x=r.randint(x0,x1); y=r.randint(y0,y1); c=r.choice(cols); rot=r.randint(0,180)
+            if r.random()<.5: out+=f'<i class="a" style="left:{x}px;top:{y}px;width:{r.randint(12,20)}px;height:{r.randint(26,40)}px;background:{c};border-radius:4px;transform:rotate({rot}deg);z-index:2;opacity:.85"></i>'
+            else: out+=f'<i class="a" style="left:{x}px;top:{y}px;width:{r.randint(14,20)}px;height:{r.randint(14,20)}px;background:{c};border-radius:50%;z-index:2;opacity:.8"></i>'
+    return out
+REV=A+'debt/review-bram.png'
+def review(W,H,hfs,suby,cy,cw,bary,label,stx,sty,conf):
+    chh=round(700*cw/1030)
+    return page(f"""{confetti(W,H,7,conf)}
+{brand_lines('#1A2438','#2F7D74')}
+<div class="a" style="left:40px;right:40px;top:108px;text-align:center;z-index:6;color:#1A2438">
+ <div style="font-family:D;font-size:{hfs}px;line-height:1">Our first review</div>
+ <div style="font-family:D;font-size:{hfs}px;line-height:1.04;color:#2F7D74">is in!</div></div>
+<div class="a" style="left:60px;right:60px;top:{suby}px;text-align:center;font-size:29px;line-height:1.35;font-weight:600;color:#1A2438;opacity:.85;z-index:6">Thank you, Bram, for trying the ADHD Debt Payoff Tracker.</div>
+<div class="a" style="left:{round((W-cw)/2)-26}px;top:{cy}px;z-index:5;transform:rotate(-1.5deg);background:#FAF8F5;border-radius:30px;padding:26px;box-shadow:0 50px 80px -34px rgba(26,36,56,.55),0 0 0 3px #fff">
+ <div style="width:{cw}px;height:{chh}px;background:url(file://{REV}) center/cover;border-radius:12px"></div></div>
+<div class="a" style="left:{round((W-cw)/2)-10}px;top:{cy-26}px;z-index:7;transform:rotate(-4deg);background:#1A2438;color:#fff;font-size:18px;font-weight:800;letter-spacing:.18em;padding:10px 20px;border-radius:999px">REAL ETSY REVIEW</div>
+<div class="a" style="left:{stx}px;top:{sty}px;width:150px;height:150px;border-radius:50%;background:#E9B949;z-index:8;transform:rotate(12deg);display:flex;align-items:center;justify-content:center;box-shadow:0 26px 40px -18px rgba(0,0,0,.5)"><svg width="76" height="76" viewBox="0 0 24 24"><path fill="#1A2438" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg></div>
+<div class="a" style="left:40px;right:40px;top:{cy+chh+52+46}px;text-align:center;font-family:H;font-weight:700;font-size:54px;color:#1A2438;z-index:6;transform:rotate(-2deg)">notes like this make our day.</div>
+{shopbar(bary,'#1A2438','#FFF4E4',label,fs=28)}""",W,H,'#FFF4E4')
+P['pin-debt-first-review']=review(1000,1500,112,372,520,840,1372,'ADHD DEBT PAYOFF TRACKER · SHOP',820,1040,
+  [(20,24,150,90,3),(850,24,980,90,3),(30,230,300,330,6),(700,230,970,330,6),(20,1190,140,1340,4),(860,1190,980,1340,4)])
+IG['ig-debt-first-review']=review(1080,1350,100,340,470,820,1236,'ADHD DEBT PAYOFF TRACKER · LINK IN BIO',890,920,
+  [(20,22,170,80,3),(910,22,1060,80,3),(30,215,300,300,6),(780,215,1050,300,6),(20,1090,170,1210,3),(910,1090,1060,1210,3)])
 
 if __name__=='__main__':
     only=sys.argv[1:]
