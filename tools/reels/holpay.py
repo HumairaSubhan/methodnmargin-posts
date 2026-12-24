@@ -15,7 +15,7 @@ def bar(n, t):  # paycheck bar with first n segments shown, segment n growing at
     return f'<div class="pbar">{out}</div><div class="pbl"><span>$0</span><span>$610 coming in</span></div>'
 S = {}
 S['hook'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#1D3157,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:520px;text-align:center;left:40px;right:40px">
  <div class="ln">{W('Paid',.15)} {W('before',.4)}</div><div class="ln">{W('the holidays?',.75,'i gold')}</div></div>
 <div class="ap sub1" data-in="1.7" data-k="up" style="top:840px">Make it last to the next paycheck.</div>
@@ -42,7 +42,7 @@ S['res'] = f'''<div class="bg" style="background:#F3EDE4"></div><div class="dots
  <div class="pbar" style="margin-top:34px">{''.join(f'<i data-grow="{23.9+i*.18:.2f}" style="width:{v/610*100:.2f}%;background:{c}"></i>' for i,(nm,v,c) in enumerate(SEG))}</div>
  <div class="lgsx">{leg}</div><div class="src">ADHD Paycheck Planner · sample data</div></div>'''
 S['out'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#1D3157,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:280px;text-align:center;left:40px;right:40px"><div class="ln">{W('Every dollar,',27.9)}</div><div class="ln">{W('one picture.',28.4,'i gold')}</div></div>
 <div class="shot ap" data-in="28.8" data-k="card"><img src="file://{A}paycheck/e-cashflow.png"><span>ADHD Paycheck Planner · Cash flow</span></div>
 <div class="obar ap" data-in="30.2" data-k="pop" style="top:1340px"><div><small>LINK IN BIO · SHOP ON ETSY</small><b>etsy.com/shop/MethodNMargins</b></div></div>'''

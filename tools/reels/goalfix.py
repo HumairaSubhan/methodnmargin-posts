@@ -20,7 +20,7 @@ S = {}
 goals = [('Eat fruit with lunch', BLUE), ('Build a $2,000 emergency fund', '#B08A4E'), ('Read 12 books', '#4E7A5A')]
 gc = ''.join(f'<div class="gc ap" data-in="{3.0+i*.25:.2f}" data-k="pop"><i style="background:{c}"></i>{n}</div>' for i, (n, c) in enumerate(goals))
 S['hook'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#1D3157,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:500px;text-align:center;left:40px;right:40px">
  <div class="ln">{W('New',.1)} {W('year',.35)} {W('goals',.6,'i gold')}</div><div class="ln">{W('fade',1.0,'i coral')} {W('fast.',1.35)}</div></div>
 <div class="ap sub1" data-in="2.4" data-k="up" style="top:820px">4 fixes that help them stick.</div>
@@ -68,7 +68,7 @@ S['f5'] = f'''<div class="bg" style="background:#E7F2EF"></div><div class="dots"
 <div class="src2" style="top:1380px;right:0;left:0;text-align:center">ADHD Goal Planner 2027</div>'''
 
 S['out'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#1D3157,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:300px;text-align:center;left:40px;right:40px"><div class="ln">{W('All',30.6)} {W('of it,',30.85)}</div><div class="ln">{W('built in.',31.9,'i gold')}</div></div>
 <div class="shot ap" data-in="31.0" data-k="card"><img src="file://{A}goal/e-today-cards.png"><span>ADHD Goal Planner 2027 · Today</span></div>
 <div class="ochips ap" data-in="32.4" data-k="up" style="top:1150px"><span>Make it smaller</span><span>2-min version</span><span>If-then</span><span>Weekly review</span></div>

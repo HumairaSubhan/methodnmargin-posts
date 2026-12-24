@@ -18,7 +18,7 @@ def bar(n, t):
     return f'<div class="pbar">{out}</div><div class="pbl"><span>$0</span><span>$4,200 this month</span></div>'
 S = {}
 S['hook'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#2E5426,{GRN} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#CFE0C4">Method <span style="color:#E9A46A">&amp;</span> Margin</div>
+<div class="brand" style="color:#CFE0C4">Method <span style="color:#E9A46A">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:500px;text-align:center;left:40px;right:40px">
  <div class="ln">{W('4 numbers',.15)}</div><div class="ln">{W('before January.',.55,'i clay2')}</div></div>
 <div class="ap sub1" data-in="1.6" data-k="up" style="top:830px;color:#CFE0C4">Check them before the month starts.</div>
@@ -44,7 +44,7 @@ S['res'] = f'''<div class="bg" style="background:#F3EDE4"></div><div class="dots
  <div class="src">ADHD Budget Planner · sample data</div></div>
 <div class="note ap" data-in="24.6" data-k="up" style="top:1430px;color:{CLAY}">savings, a debt, or a goal.</div>'''
 S['out'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#2E5426,{GRN} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#CFE0C4">Method <span style="color:#E9A46A">&amp;</span> Margin</div>
+<div class="brand" style="color:#CFE0C4">Method <span style="color:#E9A46A">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:280px;text-align:center;left:40px;right:40px"><div class="ln">{W('A new month,',26.9)}</div><div class="ln">{W('one check.',27.4,'i clay2')}</div></div>
 <div class="shot ap" data-in="27.8" data-k="card"><img src="file://{A}budget/s-monthcheck.png"><span>ADHD Budget Planner · new-month check</span></div>
 <div class="obar ap" data-in="29.0" data-k="pop" style="top:1340px"><div><small>LINK IN BIO · SHOP ON ETSY</small><b>etsy.com/shop/MethodNMargins</b></div></div>'''

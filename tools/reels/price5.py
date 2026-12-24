@@ -23,7 +23,7 @@ S = {}
 pills = ['Packaging', 'Your time', 'Overhead', 'Etsy’s cut', 'Unsellable units']
 ph = ''.join(f'<div class="dc ap" data-in="{3.0+i*.22:.2f}" data-k="pop"><b>{i+1}</b>{p}</div>' for i, p in enumerate(pills))
 S['hook'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#164452,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9DCE0">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9DCE0">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:420px;text-align:center;left:40px;right:40px">
  <div class="ln">{W('Your',.1)} {W('Etsy',.35,'i gold')} {W('price',.7)}</div><div class="ln">{W('might be',1.0)}</div><div class="ln">{W('losing money.',1.35,'i coral')}</div></div>
 <div class="ap sub1" data-in="2.7" data-k="up" style="top:860px">5 costs sellers forget:</div>
@@ -73,7 +73,7 @@ S['res'] = f'''<div class="bg" style="background:#F3EDE4"></div><div class="dots
  <div class="src">Etsy Pricing Calculator · sample data</div></div>'''
 
 S['out'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#164452,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9DCE0">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9DCE0">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:270px;text-align:center;left:40px;right:40px"><div class="ln">{W('Counts',37.0)} {W('all',37.4)}</div><div class="ln">{W('of it.',37.7,'i gold')}</div></div>
 <div class="shot ap" data-in="36.2" data-k="card"><img src="file://{A}pricing/e-result.png"><span>Etsy Pricing Calculator</span></div>
 <div class="obar ap" data-in="39.0" data-k="pop" style="top:1500px"><div><small>LINK IN BIO · SHOP ON ETSY</small><b>etsy.com/shop/MethodNMargins</b></div></div>'''

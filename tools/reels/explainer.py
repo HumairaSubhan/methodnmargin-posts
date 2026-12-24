@@ -29,7 +29,7 @@ pills = ['Bills first', 'One number', '48 hours', 'Debt date', 'Shrink it']
 cols = ['#5FB36D', '#F0A93B', '#E97A5F', '#4FB3A5', '#6E8FF0']
 pr = ''.join(f'<div class="hp ap" data-in="{2.5+i*.16}" data-k="pop"><b style="background:{cols[i]}">{i+1}</b>{p}</div>' for i, p in enumerate(pills))
 SCENES['hook'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#1D3157,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:440px;text-align:center;left:40px;right:40px">
  <div class="ln">{W('Nobody',.15)} {W('teaches',.42)}</div><div class="ln">{W('ADHD',.75,'i gold')} {W('brains',1.0)}</div><div class="ln">{W('money.',1.35,'i coral')}</div></div>
 <div class="ap sub1" data-in="2.15" data-k="up">5 habits that actually stick:</div>
@@ -91,7 +91,7 @@ SCENES['h5'] = f'''<div class="bg" style="background:#EBF0FC"></div><div class="
 th = [(A + 'budget/b1-today.png', 'ADHD Budget Planner', -6), (A + 'debt/d-home.png', 'ADHD Debt Payoff Tracker', 0), (A + 'goal/g1-detail.png', 'ADHD Goal Planner 2027', 6)]
 ths = ''.join(f'<div class="th ap" data-in="{48.4+i*.22}" data-k="pop" style="left:{40+i*340}px;transform-origin:50% 100%"><div class="tw" style="transform:rotate({r}deg)"><img src="file://{p}"><span>{l}</span></div></div>' for i, (p, l, r) in enumerate(th))
 SCENES['out'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#1D3157,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:360px;text-align:center;left:40px;right:40px"><div class="ln">{W('Small',46.8)} {W('systems.',47.05)}</div><div class="ln">{W('Not willpower.',47.6,'i gold')}</div></div>
 {ths}
 <div class="ochips ap" data-in="50.0" data-k="up"><span>Pay once</span><span>No subscription</span><span>Works offline</span></div>

@@ -20,7 +20,7 @@ def card(a, title, price, fees, profit, good, strike=None):
  <div class="src">Etsy Pricing Calculator · sample candle · Etsy (US) fees</div></div>'''
 S = {}
 S['hook'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#164452,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9DCE0">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9DCE0">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:520px;text-align:center;left:40px;right:40px">
  <div class="ln">{W('Running a',.15)}</div><div class="ln">{W('January sale?',.55,'i gold')}</div></div>
 <div class="ap sub1" data-in="1.6" data-k="up" style="top:840px">Know your floor first.</div>
@@ -43,7 +43,7 @@ S['s4'] = f'''<div class="bg" style="background:#FFF6DD"></div><div class="dots"
  <div class="rr ap" data-in="22.1" data-k="up"><span>Below this, every sale costs you</span><b style="color:{RED}">✕</b></div>
  <div class="src">Etsy Pricing Calculator · sample data</div></div>'''
 S['out'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#164452,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9DCE0">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9DCE0">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:260px;text-align:center;left:40px;right:40px"><div class="ln">{W('Price the sale',24.7)}</div><div class="ln">{W('before you post it.',25.2,'i gold')}</div></div>
 <div class="shot ap" data-in="25.6" data-k="card" style="left:250px;right:250px;top:600px"><img src="file://{A}pricing/e-result.png"><span>Etsy Pricing Calculator</span></div>
 <div class="obar ap" data-in="27.0" data-k="pop" style="top:1500px"><div><small>LINK IN BIO · SHOP ON ETSY</small><b>etsy.com/shop/MethodNMargins</b></div></div>'''

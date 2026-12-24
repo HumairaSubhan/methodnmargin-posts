@@ -12,7 +12,7 @@ def rows(t0, items, cls=''):
     return ''.join(f'<div class="gr ap {cls}" data-in="{t0+i*.35:.2f}" data-k="up"><i style="background:{GOALS[i][1]}"></i><div><small>{GOALS[i][0]}</small><b>{x}</b></div></div>' for i, x in enumerate(items))
 S = {}
 S['hook'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#43356A,{PUR} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#D9D1F2">Method <span style="color:{LIL}">&amp;</span> Margin</div>
+<div class="brand" style="color:#D9D1F2">Method <span style="color:{LIL}">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:520px;text-align:center;left:40px;right:40px">
  <div class="ln">{W('2027 goals',.15)}</div><div class="ln">{W('that last.',.55,'i lil')}</div></div>
 <div class="ap sub1" data-in="1.6" data-k="up" style="top:840px;color:#D9D1F2">4 small rules for ADHD brains.</div>
@@ -44,7 +44,7 @@ S['res'] = f'''<div class="bg" style="background:#F3EFE8"></div><div class="dots
  <div class="src">ADHD Goal Planner 2027 · sample data</div></div>
 <div class="note ap" data-in="26.4" data-k="up" style="top:1430px;color:{VIO}">a missed day doesn’t reset it.</div>'''
 S['out'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#43356A,{PUR} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#D9D1F2">Method <span style="color:{LIL}">&amp;</span> Margin</div>
+<div class="brand" style="color:#D9D1F2">Method <span style="color:{LIL}">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:280px;text-align:center;left:40px;right:40px"><div class="ln">{W('Three goals,',28.7)}</div><div class="ln">{W('one tiny step.',29.2,'i lil')}</div></div>
 <div class="shot ap" data-in="29.6" data-k="card"><img src="file://{A}goal/e-today-cards.png"><span>ADHD Goal Planner 2027 · Today</span></div>
 <div class="obar ap" data-in="30.8" data-k="pop" style="top:1340px"><div><small>LINK IN BIO · SHOP ON ETSY</small><b>etsy.com/shop/MethodNMargins</b></div></div>'''

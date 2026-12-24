@@ -42,7 +42,7 @@ S = {}
 # ---------- HOOK ----------
 chips = ''.join(f'<div class="dc ap" data-in="{2.35+i*.13:.2f}" data-k="pop"><b>{n}</b><span>${bal:,.0f}</span></div>' for i, (k, n, bal, apr) in enumerate(D))
 S['hook'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#1D3157,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:400px;text-align:center;left:40px;right:40px">
  <div class="ln">{W('Snowball',.1,'i gold')}</div><div class="ln">{W('or',.85)} {W('avalanche?',1.0,'i coral')}</div></div>
 <div class="ap sub1" data-in="2.1" data-k="up" style="top:700px">Same 8 debts. Two plans.</div>
@@ -100,7 +100,7 @@ S['s6'] = f'''<div class="bg" style="background:#FBEDE8"></div><div class="dots"
  <div class="src">ADHD Debt Payoff Tracker · sample data</div></div>'''
 # ---------- OUTRO ----------
 S['out'] = f'''<div class="bg" style="background:radial-gradient(circle at 50% 30%,#1D3157,{NAVY} 70%)"></div><div class="dots" style="opacity:.10"></div>
-<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margin</div>
+<div class="brand" style="color:#C9D3E6">Method <span style="color:#E2B85C">&amp;</span> Margins</div>
 <div class="hd" style="color:#fff;top:300px;text-align:center;left:40px;right:40px"><div class="ln">{W('Race',32.9)} {W('your',33.2)}</div><div class="ln">{W('own debts.',33.7,'i gold')}</div></div>
 <div class="shot ap" data-in="34.0" data-k="card"><img src="file://{A}debt/e-race.png"><span>ADHD Debt Payoff Tracker · Strategy race</span></div>
 <div class="ochips ap" data-in="35.0" data-k="up" style="top:1180px"><span>Pay once</span><span>No subscription</span><span>Works offline</span></div>

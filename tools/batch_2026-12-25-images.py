@@ -11,16 +11,16 @@ from lib2 import *
 P={}; IG={}
 
 def brand_center(col,acc,label):
-    return f'<div class="a" style="left:0;right:0;top:58px;text-align:center;z-index:6;color:{col}"><span style="font-family:D;font-size:32px">Method <span style="color:{acc}">&amp;</span> Margin</span><span style="font-size:15px;font-weight:800;letter-spacing:.2em;margin-left:16px;vertical-align:5px">· {label}</span></div>'
+    return f'<div class="a" style="left:0;right:0;top:58px;text-align:center;z-index:6;color:{col}"><span style="font-family:D;font-size:32px">Method <span style="color:{acc}">&amp;</span> Margins</span><span style="font-size:15px;font-weight:800;letter-spacing:.2em;margin-left:16px;vertical-align:5px">· {label}</span></div>'
 def brand_lines(col,acc):
-    return f'<div class="a" style="left:0;right:0;top:58px;display:flex;align-items:center;justify-content:center;gap:22px;z-index:6;color:{col}"><i style="width:90px;height:2px;background:{col};opacity:.4;display:block"></i><span style="font-family:D;font-size:34px">Method <span style="color:{acc}">&amp;</span> Margin</span><i style="width:90px;height:2px;background:{col};opacity:.4;display:block"></i></div>'
+    return f'<div class="a" style="left:0;right:0;top:58px;display:flex;align-items:center;justify-content:center;gap:22px;z-index:6;color:{col}"><i style="width:90px;height:2px;background:{col};opacity:.4;display:block"></i><span style="font-family:D;font-size:34px">Method <span style="color:{acc}">&amp;</span> Margins</span><i style="width:90px;height:2px;background:{col};opacity:.4;display:block"></i></div>'
 SWOOSH=lambda c,x,y,w: f'<svg class="a" style="left:{x}px;top:{y}px;z-index:5" width="{w}" height="40" viewBox="0 0 470 40"><path d="M6 28 C 120 6, 300 6, 464 22" fill="none" stroke="{c}" stroke-width="9" stroke-linecap="round"/></svg>'
 def ph(crop,w): return round(crop[3]*w/crop[2])
 
 # ---------- EDITORIAL (pin 1000x1500 / IG 1080x1350) ----------
 def editorial(W,H,bg,ink,acc,label,l1,l2,sub,img,crop,pw,px,py,circ,note,shoplabel,hfs,subw,bary,sfs=28):
     return page(f"""
-<div class="a" style="left:60px;top:58px;font-family:D;font-size:36px;color:{ink};z-index:6">Method <span style="color:{acc}">&amp;</span> Margin</div>
+<div class="a" style="left:60px;top:58px;font-family:D;font-size:36px;color:{ink};z-index:6">Method <span style="color:{acc}">&amp;</span> Margins</div>
 <div class="a" style="right:60px;top:70px;font-size:15px;font-weight:800;letter-spacing:.2em;color:{acc};z-index:6">{label}</div>
 <div class="a" style="left:56px;top:140px;z-index:6;color:{ink}">
  <div style="font-family:D;font-size:{hfs}px;line-height:.98;letter-spacing:-.02em">{l1}</div>

@@ -90,3 +90,6 @@ Use the Piano Beat loop (Epidemic 18544e4f-944e-41fc-82f0-f9c3ffbf39eb), kept LO
 - Format: high-quality animated explainer like "5 ADHD money habits" (tools/reels/explainer3.py): top progress bar, "// x of n" label + chip, kinetic headline words (Poppins Black + DM Serif italic accent), animated cards with REAL app sample numbers, alternating pastel backgrounds, navy hook + outro, no avatar.
 - Voiceover: owner makes it in ElevenLabs (male "Aeon – Calm Professional Narrator"). We write the script first, then time the animation to his file.
 - Sound: voice on top; SFX -16 dB extra, music -34 dB and ducked (tools/reels/mix6.py). No bass impacts.
+
+## Brand name (owner, 24 Dec 2026)
+Write the brand as **Method & Margins** (with s) on every image and reel. Shop URL stays etsy.com/shop/MethodNMargins. Real app screenshots may still show "METHOD & MARGIN" in the app UI; leave those as they are.
