@@ -292,3 +292,8 @@ No reel scheduled for Saturday yet.
 | 18:00 | Instagram | Budget | "Plans changed? Move the money." | posts/2026-12-24-ig-budget-move-money.jpg | #481916850 |
 | 18:00 | Pinterest (ADHD) | Budget | same | posts/2026-12-24-pin-budget-move-money.jpg | #481916873 |
 | 20:00 | Pinterest (SB Finance) | Pricing | "Where did that price come from?" | posts/2026-12-24-pin-pricing-how-we-got-here.jpg | #481916893 |
+
+### 24 Dec extra (owner request 11:19 PKT)
+| Riyadh | Network | Product | Hook | File | Metricool |
+|---|---|---|---|---|---|
+| 09:21 | Instagram | Debt | "Our first review is in!" (Bram, 5 stars) | posts/2026-12-25-ig-debt-first-review.jpg | #483734944 PUBLISHED https://www.instagram.com/p/DhUi_tTCLaX/ |
